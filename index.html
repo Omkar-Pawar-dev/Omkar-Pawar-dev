@@ -1,193 +1,579 @@
 <!doctype html>
-<html lang="en" class="light">
+<html lang="en" class="dark">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f8fafc">
-    <meta name="description" content="Omkar Pawar — IT engineering student and full-stack developer focused on orchestrating AI tools to build websites.">
-    <title>Omkar Pawar | Developer Resume</title>
-    <script>
-      tailwind = { config: { darkMode: "class" } };
-    </script>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <meta name="theme-color" content="#090b10">
+    <meta name="description" content="Omkar Pawar — IT engineering student and developer building practical software, full-stack experiences, AI workflows, and IoT projects.">
+    <link rel="icon" href="data:,">
+    <title>Omkar Pawar — Developer &amp; Builder</title>
     <style>
+      :root {
+        color-scheme: dark;
+        --bg: #090b10;
+        --surface: #10141c;
+        --surface-raised: #151a24;
+        --text: #f1f3f5;
+        --muted: #9ba4b2;
+        --subtle: #677181;
+        --line: rgba(210, 222, 240, .12);
+        --accent: #a6f36b;
+        --accent-soft: rgba(166, 243, 107, .12);
+        --blue: #8eb8ff;
+        --header: rgba(9, 11, 16, .78);
+        --shadow: 0 24px 80px rgba(0, 0, 0, .28);
+      }
+      html.light {
+        color-scheme: light;
+        --bg: #f5f6f3;
+        --surface: #fff;
+        --surface-raised: #f0f2ee;
+        --text: #151a1d;
+        --muted: #59636b;
+        --subtle: #78828a;
+        --line: rgba(25, 38, 42, .13);
+        --accent: #416f1d;
+        --accent-soft: rgba(108, 159, 64, .12);
+        --blue: #315f9e;
+        --header: rgba(245, 246, 243, .8);
+        --shadow: 0 24px 80px rgba(30, 42, 34, .10);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        transition: background .3s ease, color .3s ease;
+      }
+      body::before {
+        position: fixed;
+        z-index: -1;
+        inset: 0;
+        background-image: radial-gradient(rgba(165, 182, 200, .12) .7px, transparent .7px);
+        background-size: 26px 26px;
+        content: "";
+        mask-image: linear-gradient(to bottom, black, transparent 76%);
+        pointer-events: none;
+      }
+      a { color: inherit; }
+      button { color: inherit; font: inherit; }
+      button, a { -webkit-tap-highlight-color: transparent; }
+      button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+      .shell { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+      .progress-track { position: fixed; z-index: 20; inset: 0 0 auto; height: 2px; }
+      .progress-bar { width: 0; height: 100%; background: var(--accent); }
+      .site-header {
+        position: fixed; z-index: 15; inset: 0 0 auto;
+        border-bottom: 1px solid transparent;
+        background: var(--header); backdrop-filter: blur(16px);
+        transition: border-color .25s ease;
+      }
+      .site-header.scrolled { border-color: var(--line); }
+      .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+      .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 750; letter-spacing: -.04em; }
+      .brand-mark { display: grid; width: 32px; aspect-ratio: 1; place-items: center; border-radius: 10px; background: var(--accent); color: #10150d; font-size: 13px; font-weight: 900; }
+      .nav-links { display: flex; align-items: center; gap: 30px; margin: 0; padding: 0; list-style: none; }
+      .nav-links a { color: var(--muted); font-size: 13px; text-decoration: none; transition: color .2s ease; }
+      .nav-links a:hover, .nav-links a.active { color: var(--text); }
+      .nav-actions { display: flex; align-items: center; gap: 10px; }
+      .icon-button, .menu-toggle {
+        display: grid; width: 38px; height: 38px; place-items: center;
+        border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer;
+        transition: border-color .2s ease, transform .2s ease;
+      }
+      .icon-button:hover, .menu-toggle:hover { transform: translateY(-2px); border-color: var(--accent); }
+      .icon-button svg, .menu-toggle svg { width: 16px; height: 16px; }
+      .menu-toggle { display: none; }
+      .hero { min-height: 790px; display: grid; align-items: center; padding: 150px 0 110px; overflow: hidden; }
+      .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; gap: 48px; }
+      .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--muted); font: 11px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .16em; text-transform: uppercase; }
+      .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 14px var(--accent); animation: pulse 2s ease-in-out infinite; }
+      h1 { max-width: 720px; margin: 24px 0 20px; font-size: clamp(54px, 8.4vw, 104px); line-height: .96; letter-spacing: -.085em; }
+      h1 span { display: block; color: var(--accent); }
+      .hero-copy { max-width: 535px; margin: 0; color: var(--muted); font-size: clamp(16px, 2vw, 19px); line-height: 1.75; }
+      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+      .button {
+        display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 10px;
+        padding: 0 18px; border: 1px solid var(--line); border-radius: 5px;
+        background: transparent; color: var(--text); font-size: 13px; font-weight: 650; text-decoration: none;
+        transition: transform .2s ease, border-color .2s ease, background .2s ease;
+      }
+      .button:hover { transform: translateY(-3px); border-color: var(--accent); }
+      .button.primary { border-color: var(--accent); background: var(--accent); color: #12170e; }
+      .button.primary:hover { background: transparent; color: var(--accent); }
+      .button svg { width: 15px; height: 15px; }
+      .hero-meta { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 42px; color: var(--subtle); font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .04em; }
+      .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+      .hero-meta svg { width: 14px; height: 14px; color: var(--accent); }
+      .visual-wrap { position: relative; min-height: 420px; display: grid; place-items: center; }
+      .visual-glow { position: absolute; width: 360px; height: 360px; border-radius: 50%; background: radial-gradient(circle, var(--accent-soft), transparent 68%); filter: blur(10px); }
+      .orbit { position: absolute; width: min(100%, 420px); aspect-ratio: 1; border: 1px solid var(--line); border-radius: 50%; animation: orbit-spin 38s linear infinite; }
+      .orbit::before, .orbit::after { position: absolute; content: ""; border: 1px solid var(--line); border-radius: 50%; }
+      .orbit::before { inset: 12%; }
+      .orbit::after { inset: 25%; }
+      .orbit-node { position: absolute; top: 18%; right: 14%; width: 11px; height: 11px; border: 3px solid var(--bg); border-radius: 50%; background: var(--accent); box-shadow: 0 0 20px var(--accent); }
+      .orbit-node.second { top: auto; right: auto; bottom: 13%; left: 24%; width: 8px; height: 8px; background: var(--blue); box-shadow: 0 0 18px var(--blue); }
+      .code-card { position: relative; z-index: 1; width: min(100%, 365px); overflow: hidden; border: 1px solid var(--line); border-radius: 9px; background: color-mix(in srgb, var(--surface) 92%, transparent); box-shadow: var(--shadow); transform: rotate(-3deg); animation: float 6s ease-in-out infinite; }
+      .code-top { display: flex; align-items: center; gap: 6px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+      .code-top i { width: 7px; height: 7px; border-radius: 50%; background: #ef776d; }
+      .code-top i:nth-child(2) { background: #e5b867; }
+      .code-top i:nth-child(3) { background: #7bcf8e; }
+      .code-top span { margin-left: auto; color: var(--subtle); font: 10px ui-monospace, monospace; }
+      .code-body { padding: 22px 23px 25px; font: 12px/2 ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .code-line { display: block; color: var(--muted); white-space: nowrap; }
+      .code-line .num { display: inline-block; width: 25px; color: var(--subtle); }
+      .code-line .key { color: var(--blue); }
+      .code-line .str { color: var(--accent); }
+      .code-line.indent { padding-left: 23px; }
+      .code-caption { position: absolute; right: -10px; bottom: 28px; z-index: 2; padding: 10px 13px; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); color: var(--muted); font: 10px ui-monospace, monospace; letter-spacing: .05em; box-shadow: var(--shadow); }
+      .section { padding: 112px 0; border-top: 1px solid var(--line); }
+      .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 42px; }
+      .section-kicker { margin: 0 0 12px; color: var(--accent); font: 11px ui-monospace, monospace; letter-spacing: .16em; text-transform: uppercase; }
+      h2 { margin: 0; font-size: clamp(34px, 5vw, 56px); line-height: 1.08; letter-spacing: -.065em; }
+      .section-intro { max-width: 380px; margin: 0; color: var(--muted); font-size: 14px; }
+      .about-grid { display: grid; grid-template-columns: .95fr 1.05fr; gap: 80px; align-items: start; }
+      .about-statement { margin: 0; font-size: clamp(25px, 3.2vw, 39px); line-height: 1.3; letter-spacing: -.05em; }
+      .about-statement em { color: var(--accent); font-style: normal; }
+      .about-copy { color: var(--muted); font-size: 15px; }
+      .about-copy p { margin: 0 0 18px; }
+      .about-facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 30px; border: 1px solid var(--line); background: var(--line); }
+      .fact { min-height: 105px; padding: 18px; background: var(--bg); }
+      .fact strong { display: block; margin-bottom: 5px; font-size: 14px; }
+      .fact span { color: var(--muted); font-size: 12px; }
+      .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin: -12px 0 25px; }
+      .filter-button { padding: 7px 13px; border: 1px solid var(--line); border-radius: 999px; background: transparent; color: var(--muted); font-size: 11px; cursor: pointer; transition: .2s ease; }
+      .filter-button:hover, .filter-button[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--text); }
+      .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+      .project-card {
+        position: relative; min-height: 306px; display: flex; flex-direction: column; overflow: hidden;
+        padding: 25px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface);
+        transition: transform .28s ease, border-color .28s ease, background .28s ease;
+      }
+      .project-card:hover { transform: translateY(-6px); border-color: color-mix(in srgb, var(--accent) 55%, var(--line)); background: var(--surface-raised); }
+      .project-card.featured { grid-column: span 2; min-height: 355px; background: linear-gradient(115deg, var(--surface) 0%, var(--surface) 60%, var(--accent-soft) 100%); }
+      .project-card[hidden] { display: none; }
+      .project-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 27px; }
+      .project-index { color: var(--subtle); font: 11px ui-monospace, monospace; }
+      .project-type { padding: 5px 9px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font: 10px ui-monospace, monospace; }
+      .project-card h3 { max-width: 610px; margin: 0 0 12px; font-size: clamp(20px, 2.5vw, 28px); line-height: 1.2; letter-spacing: -.045em; }
+      .project-card:not(.featured) h3 { font-size: 22px; }
+      .project-card p { max-width: 640px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+      .project-footer { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 15px; margin-top: auto; padding-top: 25px; }
+      .tags { display: flex; flex-wrap: wrap; gap: 7px; }
+      .tag { padding: 5px 8px; border-radius: 3px; background: var(--bg); color: var(--muted); font: 10px ui-monospace, monospace; }
+      .project-link { color: var(--accent); font-size: 12px; font-weight: 650; text-decoration: none; white-space: nowrap; }
+      .project-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .project-link + .project-link { margin-left: 12px; }
+      .skills-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+      .skill-intro { max-width: 350px; color: var(--muted); font-size: 14px; }
+      .skill-list { border-top: 1px solid var(--line); }
+      .skill-row { display: grid; grid-template-columns: 155px 1fr; gap: 25px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+      .skill-row h3 { margin: 2px 0 0; font-size: 13px; }
+      .skill-row p { margin: 0; color: var(--muted); font-size: 13px; }
+      .timeline { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+      .timeline-card { padding: 25px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); }
+      .timeline-date { color: var(--accent); font: 11px ui-monospace, monospace; letter-spacing: .04em; }
+      .timeline-card h3 { margin: 15px 0 7px; font-size: 18px; letter-spacing: -.025em; }
+      .timeline-card p { margin: 0; color: var(--muted); font-size: 13px; }
+      .timeline-card p + p { margin-top: 12px; }
+      .contact-section { padding: 120px 0 95px; }
+      .contact-card { position: relative; overflow: hidden; padding: clamp(28px, 7vw, 72px); border: 1px solid var(--line); border-radius: 8px; background: linear-gradient(125deg, var(--surface) 10%, var(--accent-soft)); }
+      .contact-card::after { position: absolute; right: -100px; bottom: -210px; width: 390px; aspect-ratio: 1; border: 1px solid var(--line); border-radius: 50%; box-shadow: 0 0 0 36px var(--bg), 0 0 0 37px var(--line), 0 0 0 74px var(--bg), 0 0 0 75px var(--line); content: ""; pointer-events: none; }
+      .contact-card h2 { max-width: 650px; }
+      .contact-card p { max-width: 480px; margin: 20px 0 28px; color: var(--muted); }
+      .contact-links { display: flex; flex-wrap: wrap; gap: 12px; }
+      footer { padding: 22px 0 30px; border-top: 1px solid var(--line); color: var(--subtle); font: 11px ui-monospace, monospace; }
+      .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+      .back-top { color: var(--muted); text-decoration: none; }
+      .back-top:hover { color: var(--accent); }
+      .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+      .reveal.visible { opacity: 1; transform: translateY(0); }
+      .reveal.delay-1 { transition-delay: .1s; }
+      .reveal.delay-2 { transition-delay: .2s; }
+      @keyframes float { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-12px) rotate(-1deg); } }
+      @keyframes orbit-spin { to { transform: rotate(360deg); } }
+      @keyframes pulse { 50% { opacity: .45; box-shadow: 0 0 4px var(--accent); } }
+      @media (max-width: 760px) {
+        .shell { width: min(100% - 36px, 560px); }
+        .nav { min-height: 64px; }
+        .menu-toggle { display: grid; }
+        .nav-links {
+          position: absolute; top: calc(100% + 1px); inset-inline: 0; display: none; flex-direction: column;
+          align-items: stretch; gap: 0; padding: 8px 18px 16px; border-bottom: 1px solid var(--line); background: var(--bg);
+        }
+        .nav-links.open { display: flex; }
+        .nav-links a { display: block; padding: 11px 0; }
+        .hero { min-height: unset; padding: 130px 0 86px; }
+        .hero-grid { grid-template-columns: 1fr; gap: 15px; }
+        h1 { font-size: clamp(56px, 15vw, 88px); }
+        .visual-wrap { min-height: 360px; margin-top: 5px; }
+        .orbit { width: min(100%, 350px); }
+        .visual-glow { width: 300px; height: 300px; }
+        .code-card { width: min(90%, 345px); }
+        .section { padding: 82px 0; }
+        .section-heading { display: block; margin-bottom: 30px; }
+        .section-intro { margin-top: 15px; }
+        .about-grid, .skills-layout { grid-template-columns: 1fr; gap: 26px; }
+        .projects-grid { grid-template-columns: 1fr; }
+        .project-card.featured { grid-column: auto; }
+        .project-card { min-height: 285px; padding: 21px; }
+        .project-card.featured { min-height: 330px; }
+        .timeline { grid-template-columns: 1fr; }
+        .contact-section { padding: 80px 0 65px; }
+        .contact-card::after { opacity: .45; }
+      }
+      @media (max-width: 460px) {
+        .hero-meta { gap: 12px; }
+        .skill-row { grid-template-columns: 1fr; gap: 5px; }
+        .project-footer { align-items: start; flex-direction: column; }
+        .about-facts { grid-template-columns: 1fr 1fr; }
+        .footer-row { align-items: start; flex-direction: column; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+        .reveal { opacity: 1; transform: none; }
+      }
       @media print {
-        @page { size: A4; margin: 10mm 11mm; }
-        html, body { background: #fff !important; color: #111827 !important; }
-        body { font-size: 9pt !important; line-height: 1.35 !important; }
-        .resume { width: 100% !important; max-width: none !important; padding: 0 !important; }
-        .resume > .grid { grid-template-columns: 220px minmax(0, 1fr) !important; gap: 12px !important; }
-        .controls, .screen-only { display: none !important; }
-        .print-ink, .print-ink * { color: #111827 !important; }
-        .print-muted, .print-muted * { color: #374151 !important; }
-        .print-border { border-color: #cbd5e1 !important; }
-        .print-surface { background: #fff !important; }
-        a { text-decoration: none !important; }
-        a[href^="http"]::after { content: none !important; }
-        section, article, .keep-together { break-inside: avoid; }
-        .projects { gap: 5px !important; }
-        .project { padding: 6px 8px !important; }
-        h1 { font-size: 24pt !important; }
-        h2 { font-size: 11pt !important; }
-        h3 { font-size: 9pt !important; }
-        .print-tight { gap: 7px !important; }
-        .print-small { font-size: 8pt !important; }
-        .print-hide-empty { display: none !important; }
+        @page { size: A4; margin: 12mm; }
+        :root, html.light { color-scheme: light; --bg: #fff; --surface: #fff; --surface-raised: #fff; --text: #111827; --muted: #374151; --subtle: #64748b; --line: #cbd5e1; --accent: #166534; --accent-soft: #f0fdf4; --blue: #1d4ed8; }
+        body { background: white !important; font-size: 9pt; }
+        .site-header, .progress-track, .hero-actions, .filter-row, .contact-section, .back-top { display: none !important; }
+        .hero { min-height: unset; padding: 10px 0 30px; }
+        .hero-grid { grid-template-columns: 1fr; }
+        .visual-wrap { display: none; }
+        h1 { margin-top: 5px; font-size: 38pt; }
+        .section { padding: 25px 0; }
+        .project-card { min-height: unset; break-inside: avoid; }
+        .project-card.featured { grid-column: span 2; }
+        .projects-grid { gap: 8px; }
+        .reveal { opacity: 1; transform: none; }
       }
     </style>
   </head>
-  <body class="bg-slate-100 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
-    <header class="resume mx-auto flex max-w-6xl items-center justify-end gap-2 px-4 py-4 sm:px-6 lg:px-8 controls">
-      <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
-        class="rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800">
-        <span id="theme-label">Dark mode</span>
-      </button>
-      <button type="button" onclick="window.print()"
-        class="rounded-md bg-slate-900 px-3 py-2 text-sm font-semibold text-white hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-600 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white">
-        Download / Print PDF
-      </button>
+  <body>
+    <div class="progress-track" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+    <header class="site-header" id="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Omkar Pawar, home"><span class="brand-mark">OP</span><span>Omkar Pawar</span></a>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">Selected work</a></li>
+          <li><a href="#skills">Toolkit</a></li>
+          <li><a href="#journey">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          </button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+          </button>
+        </div>
+      </nav>
     </header>
 
-    <main class="resume mx-auto max-w-6xl px-4 pb-8 sm:px-6 lg:px-8">
-      <div class="grid gap-5 lg:grid-cols-[250px_minmax(0,1fr)]">
-        <aside aria-label="Contact, skills, and education" class="space-y-5">
-          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <p class="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-sky-700 dark:text-sky-400 print-muted">Developer resume</p>
-            <h1 class="text-3xl font-bold tracking-tight text-slate-950 dark:text-white print-ink">Omkar Pawar</h1>
-            <p class="mt-2 text-sm font-medium leading-5 text-slate-700 dark:text-slate-300 print-muted">IT Engineering Student | Full-Stack Developer | AI-Orchestrated Website Builder</p>
-            <div class="mt-4 space-y-2 border-t border-slate-200 pt-4 text-sm dark:border-slate-700 print-border print-small">
-              <p class="text-slate-600 dark:text-slate-300 print-muted">Kalewadi, Pimpri-Chinchwad (PCMC), Pune, Maharashtra, India</p>
-              <p><a class="break-all font-medium text-sky-800 underline decoration-slate-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-slate-600 print-ink" href="mailto:omkarpawar.rmdstic.it@gmail.com">omkarpawar.rmdstic.it@gmail.com</a></p>
-              <p><a class="font-medium text-sky-800 underline decoration-slate-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-slate-600 print-ink" href="https://github.com/Omkar-Pawar-dev">github.com/Omkar-Pawar-dev</a></p>
-              <p class="text-slate-600 dark:text-slate-300 print-muted">GitHub (secondary): <a class="underline decoration-slate-300 underline-offset-2 print-ink" href="https://github.com/Omgp9308">github.com/Omgp9308</a></p>
-              <p class="text-slate-600 dark:text-slate-300 print-muted">X / Twitter · LinkedIn · YouTube: <span class="font-medium text-slate-800 dark:text-slate-100 print-ink">@Omgp9308</span></p>
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow"><span class="status-dot"></span> Developer · Builder · Problem solver</p>
+            <h1>Ideas into <span>working things.</span></h1>
+            <p class="hero-copy">I'm Omkar, an IT engineering student who builds full-stack experiences, practical AI workflows, and software that solves real problems.</p>
+            <div class="hero-actions">
+              <a class="button primary" href="#work">Explore my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a>
+              <a class="button" href="mailto:omkarp2541@gmail.com">Let's connect</a>
+              <button class="button" type="button" onclick="window.print()">Download resume</button>
             </div>
-          </section>
-
-          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <h2 class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Technical skills</h2>
-            <dl class="space-y-3 text-xs leading-5 print-small">
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Languages</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Python, C, C++, JavaScript, SQL, PL/SQL, Bash</dd></div>
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Web &amp; backend</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Node.js, Express.js, React, Flask, SQLAlchemy, HTML5, CSS3, Tailwind CSS, Bootstrap 5</dd></div>
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Databases</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">MySQL, PostgreSQL, MongoDB</dd></div>
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">AI, automation &amp; tools</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">PyTorch, scikit-learn, pandas, NumPy, n8n, Hugging Face, OpenRouter, NVIDIA NIM, Docker, Git, GitHub</dd></div>
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Hardware &amp; IoT</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">NodeMCU ESP8266, ESP32, HC-SR04 ultrasonic sensors, Blynk IoT</dd></div>
-              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Cloud &amp; deployment</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Render, Vercel, GitHub Pages; Cloudflare Workers and Oracle Cloud Infrastructure (exploring)</dd></div>
-            </dl>
-          </section>
-
-          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <h2 class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Education</h2>
-            <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">B.E. in Information Technology</h3>
-            <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">RMD Sinhgad School of Engineering (RMDSTIC), Warje, Pune</p>
-            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">Savitribai Phule Pune University (SPPU) · 2024 Pattern</p>
-            <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">Expected graduation: 2028 · Third Year, Semester 5</p>
-            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted"><span class="font-semibold text-slate-800 dark:text-slate-100 print-ink">SGPAs, first 4 semesters:</span> 9.27, 9.0, 7.95, 8.95</p>
-            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted"><span class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Coursework:</span> Operating Systems, AI &amp; Machine Learning, Theory of Computation, IoT, Advanced DBMS (PEC), IPR &amp; Cyber Laws (OE)</p>
-          </section>
-        </aside>
-
-        <div class="space-y-5">
-          <section aria-labelledby="summary-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <h2 id="summary-heading" class="mb-2 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Professional summary</h2>
-            <p class="text-sm leading-6 text-slate-700 dark:text-slate-300 print-muted print-small">Information Technology engineering undergraduate at RMD Sinhgad School of Engineering (SPPU), primarily focused on building websites and full-stack applications by orchestrating AI tools and workflows. I value clean, deterministic architectures and practical technical execution, with additional project experience in automation and IoT. Technical Team Head at the SAINT Student Committee and Technical Team Member at the AWS Student Builder Group.</p>
-          </section>
-
-          <section aria-labelledby="projects-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <div class="mb-3 flex items-baseline justify-between gap-3">
-              <h2 id="projects-heading" class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Featured projects</h2>
-              <p class="text-xs text-slate-500 dark:text-slate-400 print-muted">Selected technical work</p>
+            <div class="hero-meta">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Pune, India</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48 2.12 2.12m0-12.72-2.12 2.12m-8.48 8.48-2.12 2.12"></path><circle cx="12" cy="12" r="4"></circle></svg>Building with curiosity</span>
             </div>
-            <div class="projects grid gap-2 sm:grid-cols-2">
-              <article class="project keep-together rounded-md border border-sky-300 bg-sky-50/70 p-4 dark:border-sky-800 dark:bg-slate-800/70 print-border print-surface sm:col-span-2">
-                <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                  <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Host-Authoritative WebRTC Multiplayer Quiz Platform</h3>
-                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-sky-800 dark:text-sky-300 print-muted">Deployed · Live demo</span>
-                </div>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">A low-latency multiplayer quiz platform inspired by Giga Quizzes, featuring per-question multipliers, Fastest Finger First scoring, and no persistent user data storage.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">WebRTC · Node.js · GitHub Pages · Metered Open Relay TURN · HTML/JS</p>
-                <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium">
-                  <a class="text-sky-800 underline decoration-sky-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-sky-700 print-ink" href="https://omkar-pawar-dev.github.io/quiz-platform/">Play the live demo ↗</a>
-                  <a class="text-sky-800 underline decoration-sky-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-sky-700 print-ink" href="https://github.com/Omkar-Pawar-dev/quiz-platform">View source ↗</a>
-                </div>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">GRAMODYOG.AI <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">(Team ACRIOS) — SIH 2026 &amp; AVISHKAR 2026</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built an NLP-powered multilingual AI business advisory assistant and deterministic financial scheme router for rural micro-entrepreneurs using Window Buffer Memory and geospatial querying.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">n8n · Hugging Face · OpenRouter APIs · NLP · OpenStreetMap Overpass API</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">DIGIbazaar — Full-Stack E-Commerce Web App <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Mar 2026</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Developed a full-stack e-commerce platform with role-based access control, product search, shopping cart, and order tracking.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">HTML5 · CSS3 · JavaScript · Node.js · Express.js · MySQL</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">TaskMaster Pro — RBAC Task Management App <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Feb 2026</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built and deployed a CRUD web application implementing four-level role-based access control: Guest, Standard, Manager, and Superadmin.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Python · Flask · SQLAlchemy</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Full-Stack Timetable Scheduler <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Sep 2025</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Created a constraint satisfaction solver-based scheduling web application with separate frontend and backend cloud deployments.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Flask · SQLAlchemy · React · Bootstrap · Render · Vercel</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Smart Water Tank Monitor &amp; Desktop Study Guide (IoT) <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Oct–Dec 2026</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built an IoT telemetry prototype with ultrasonic level sensing and buzzer/LED alerts, then repurposed the setup into a compact desktop study guide.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">NodeMCU ESP8266 · HC-SR04 Ultrasonic Sensor · Blynk IoT</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Automated Lab Compilation Pipeline <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Jul 2026</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Engineered a localized pipeline to dynamically generate SQL scripts, terminal logs, SVG ER diagrams, and formatted PDF lab submissions.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Python · MySQL · Docker · SVG · LaTeX/PDF</p>
-              </article>
-              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">ClinicChatBot &amp; Visual Search Engine <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Jul 2025</span></h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Deployed a rule-based clinic appointment and token management chatbot alongside a PyTorch-based visual search engine project.</p>
-                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Node.js · PyTorch · Render</p>
-              </article>
+          </div>
+          <div class="visual-wrap" aria-label="A code window representing Omkar's work">
+            <div class="visual-glow"></div><div class="orbit"><span class="orbit-node"></span><span class="orbit-node second"></span></div>
+            <div class="code-card">
+              <div class="code-top"><i></i><i></i><i></i><span>omkar.dev.js</span></div>
+              <div class="code-body" aria-hidden="true">
+                <span class="code-line"><span class="num">01</span><span class="key">const</span> developer = {</span>
+                <span class="code-line indent"><span class="num">02</span>focus: <span class="str">"full-stack"</span>,</span>
+                <span class="code-line indent"><span class="num">03</span>approach: <span class="str">"build &amp; learn"</span>,</span>
+                <span class="code-line indent"><span class="num">04</span>tools: [<span class="str">"code"</span>, <span class="str">"AI"</span>, <span class="str">"curiosity"</span>],</span>
+                <span class="code-line indent"><span class="num">05</span>ship: <span class="key">async</span> () =&gt; ideas</span>
+                <span class="code-line"><span class="num">06</span>};</span>
+              </div>
             </div>
-          </section>
-
-          <section aria-labelledby="leadership-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
-            <h2 id="leadership-heading" class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Leadership &amp; campus involvement</h2>
-            <div class="space-y-3">
-              <article class="keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Technical Team Head — SAINT Student Committee, RMDSTIC</h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Led technical operations, volunteer coordination, and interactive icebreaker sessions for the First-Year (FE) Induction Program (IT &amp; ENTC) in Sept 2026 and Second-Year (SE) Induction in Aug 2026. Participated in digital safety awareness initiatives under the Cyber Guards program.</p>
-              </article>
-              <article class="keep-together">
-                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Technical Team Member — AWS Student Builder Group (SBG), RMDSTIC</h3>
-                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Contributing to the Technical department for cloud learning initiatives and hands-on technical sessions on campus.</p>
-              </article>
-            </div>
-          </section>
+            <div class="code-caption">OPEN TO WHAT'S NEXT ↗</div>
+          </div>
         </div>
-      </div>
-      <footer class="mt-5 border-t border-slate-200 pt-3 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400 print-border print-muted">
-        <p>Omkar Pawar · Developer Resume</p>
-      </footer>
-    </main>
+      </section>
 
+      <section class="section" id="about">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div><p class="section-kicker">01 / A little about me</p><h2>Curiosity is my<br>favorite framework.</h2></div>
+            <p class="section-intro">From a multiplayer quiz to IoT prototypes, I like taking ideas from the first sketch to something people can use.</p>
+          </div>
+          <div class="about-grid">
+            <p class="about-statement reveal">I care about the details that make software <em>useful, thoughtful,</em> and dependable.</p>
+            <div class="about-copy reveal delay-1">
+              <p>I'm pursuing a B.E. in Information Technology at RMD Sinhgad School of Engineering (SPPU), Pune. My main focus is building websites and full-stack applications by orchestrating AI tools and workflows.</p>
+              <p>I value clean, deterministic architectures and practical technical execution. Along the way, I've explored automation, machine learning, and connected hardware—and found that every project teaches me a new way to think.</p>
+              <div class="about-facts">
+                <div class="fact"><strong>Full-stack</strong><span>Interfaces, APIs &amp; data</span></div>
+                <div class="fact"><strong>AI workflows</strong><span>Orchestration &amp; automation</span></div>
+                <div class="fact"><strong>Hands-on</strong><span>From web apps to IoT</span></div>
+                <div class="fact"><strong>Always learning</strong><span>Currently exploring cloud</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div><p class="section-kicker">02 / Selected work</p><h2>Built to be useful.</h2></div>
+            <p class="section-intro">A selection of projects across web, AI, automation, and hardware. Pick a lane to explore.</p>
+          </div>
+          <div class="filter-row reveal" role="group" aria-label="Filter projects">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">All projects</button>
+            <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+            <button class="filter-button" type="button" data-filter="ai" aria-pressed="false">AI &amp; automation</button>
+            <button class="filter-button" type="button" data-filter="systems" aria-pressed="false">Systems &amp; IoT</button>
+          </div>
+          <div class="projects-grid" id="projects-grid">
+            <article class="project-card featured reveal" data-category="web">
+              <div class="project-top"><span class="project-index">PROJECT 01 — FEATURED</span><span class="project-type">Live multiplayer</span></div>
+              <h3>Host-Authoritative WebRTC Multiplayer Quiz Platform</h3>
+              <p>A low-latency multiplayer quiz platform inspired by Giga Quizzes, featuring per-question multipliers, Fastest Finger First scoring, and no persistent user data storage.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">WebRTC</span><span class="tag">Node.js</span><span class="tag">GitHub Pages</span><span class="tag">Metered Open Relay TURN</span></div><div><a class="project-link" href="https://omkar-pawar-dev.github.io/quiz-platform/" target="_blank" rel="noreferrer">Play live ↗</a><a class="project-link" href="https://github.com/Omkar-Pawar-dev/quiz-platform" target="_blank" rel="noreferrer">Source ↗</a></div></div>
+            </article>
+            <article class="project-card reveal delay-1" data-category="ai">
+              <div class="project-top"><span class="project-index">PROJECT 02</span><span class="project-type">SIH 2026 · AVISHKAR 2026</span></div>
+              <h3>GRAMODYOG.AI</h3>
+              <p>With Team ACRIOS, built an NLP-powered multilingual business-advisory assistant and deterministic financial scheme router for rural micro-entrepreneurs, using memory and geospatial querying.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">n8n</span><span class="tag">Hugging Face</span><span class="tag">NLP</span><span class="tag">OpenStreetMap</span></div></div>
+            </article>
+            <article class="project-card reveal delay-2" data-category="web">
+              <div class="project-top"><span class="project-index">PROJECT 03</span><span class="project-type">Full-stack · Mar 2026</span></div>
+              <h3>DIGIbazaar</h3>
+              <p>A full-stack e-commerce platform with role-based access control, product search, shopping cart, and order tracking.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">JavaScript</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span></div></div>
+            </article>
+            <article class="project-card reveal" data-category="web">
+              <div class="project-top"><span class="project-index">PROJECT 04</span><span class="project-type">Deployed · Feb 2026</span></div>
+              <h3>TaskMaster Pro</h3>
+              <p>A CRUD task-management app with four levels of role-based access: Guest, Standard, Manager, and Superadmin.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLAlchemy</span></div></div>
+            </article>
+            <article class="project-card reveal delay-1" data-category="web">
+              <div class="project-top"><span class="project-index">PROJECT 05</span><span class="project-type">Scheduling · Sep 2025</span></div>
+              <h3>Full-Stack Timetable Scheduler</h3>
+              <p>A constraint satisfaction solver-based scheduling web app with separately deployed frontend and backend.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">Flask</span><span class="tag">React</span><span class="tag">Render</span><span class="tag">Vercel</span></div></div>
+            </article>
+            <article class="project-card reveal" data-category="systems">
+              <div class="project-top"><span class="project-index">PROJECT 06</span><span class="project-type">IoT · Oct–Dec 2026</span></div>
+              <h3>Smart Water Tank Monitor</h3>
+              <p>An IoT telemetry prototype with ultrasonic level sensing and buzzer/LED alerts, later repurposed into a compact desktop study guide.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">ESP8266</span><span class="tag">HC-SR04</span><span class="tag">Blynk IoT</span></div></div>
+            </article>
+            <article class="project-card reveal delay-1" data-category="systems">
+              <div class="project-top"><span class="project-index">PROJECT 07</span><span class="project-type">Automation · Jul 2026</span></div>
+              <h3>Automated Lab Compilation Pipeline</h3>
+              <p>A localized pipeline that dynamically generates SQL scripts, terminal logs, SVG ER diagrams, and formatted PDF lab submissions.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">Python</span><span class="tag">MySQL</span><span class="tag">Docker</span><span class="tag">SVG / PDF</span></div></div>
+            </article>
+            <article class="project-card reveal" data-category="ai">
+              <div class="project-top"><span class="project-index">PROJECT 08</span><span class="project-type">Deployed · Jul 2025</span></div>
+              <h3>ClinicChatBot &amp; Visual Search Engine</h3>
+              <p>A rule-based clinic appointment and token-management chatbot alongside a PyTorch-based visual search engine project.</p>
+              <div class="project-footer"><div class="tags"><span class="tag">Node.js</span><span class="tag">PyTorch</span><span class="tag">Render</span></div></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div><p class="section-kicker">03 / The toolkit</p><h2>Many tools.<br>One curious mind.</h2></div>
+            <p class="section-intro">Technologies I use to turn a problem into a working, understandable solution.</p>
+          </div>
+          <div class="skills-layout">
+            <p class="skill-intro reveal">I enjoy choosing the right tool for the job, learning what I need, and keeping the architecture easy to reason about.</p>
+            <div class="skill-list reveal delay-1">
+              <div class="skill-row"><h3>Languages</h3><p>Python, C, C++, JavaScript, SQL, PL/SQL, Bash</p></div>
+              <div class="skill-row"><h3>Web &amp; backend</h3><p>Node.js, Express.js, React, Flask, SQLAlchemy, HTML5, CSS3, Tailwind CSS, Bootstrap 5</p></div>
+              <div class="skill-row"><h3>AI &amp; data</h3><p>PyTorch, scikit-learn, pandas, NumPy, n8n, Hugging Face, OpenRouter, NVIDIA NIM</p></div>
+              <div class="skill-row"><h3>Databases</h3><p>MySQL, PostgreSQL, MongoDB</p></div>
+              <div class="skill-row"><h3>Hardware &amp; IoT</h3><p>NodeMCU ESP8266, ESP32, HC-SR04 ultrasonic sensors, Blynk IoT</p></div>
+              <div class="skill-row"><h3>Cloud &amp; tools</h3><p>Docker, Git, GitHub, Render, Vercel, GitHub Pages; exploring Cloudflare Workers and Oracle Cloud Infrastructure</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="journey">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <div><p class="section-kicker">04 / Learning &amp; leading</p><h2>Growing by doing.</h2></div>
+            <p class="section-intro">Building a strong foundation in engineering, and finding ways to share it with the campus community.</p>
+          </div>
+          <div class="timeline">
+            <article class="timeline-card reveal">
+              <span class="timeline-date">2024 — 2028 · PUNE, INDIA</span>
+              <h3>B.E. in Information Technology</h3>
+              <p>RMD Sinhgad School of Engineering (RMDSTIC), Savitribai Phule Pune University (SPPU).</p>
+              <p>Expected graduation: 2028 · Third Year, Semester 5</p>
+              <p><strong>SGPAs, first 4 semesters:</strong> 9.27, 9.0, 7.95, 8.95</p>
+              <p><strong>Coursework:</strong> Operating Systems, AI &amp; Machine Learning, Theory of Computation, IoT, Advanced DBMS, IPR &amp; Cyber Laws.</p>
+            </article>
+            <article class="timeline-card reveal delay-1">
+              <span class="timeline-date">CAMPUS LEADERSHIP</span>
+              <h3>Technical Team Head</h3>
+              <p>SAINT Student Committee, RMDSTIC</p>
+              <p>Led technical operations, volunteer coordination, and interactive icebreaker sessions for the FE Induction Program (IT &amp; ENTC) in Sept 2026 and SE Induction in Aug 2026. Participated in digital safety awareness initiatives under the Cyber Guards program.</p>
+            </article>
+            <article class="timeline-card reveal">
+              <span class="timeline-date">CLOUD LEARNING</span>
+              <h3>Technical Team Member</h3>
+              <p>AWS Student Builder Group (SBG), RMDSTIC</p>
+              <p>Contributing to the Technical department for cloud learning initiatives and hands-on technical sessions on campus.</p>
+            </article>
+            <article class="timeline-card reveal delay-1">
+              <span class="timeline-date">OUTSIDE THE BUILD</span>
+              <h3>Curious by default</h3>
+              <p>Exploring how thoughtful AI orchestration, clean system design, and practical engineering can make useful ideas real.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="shell">
+          <div class="contact-card reveal">
+            <p class="section-kicker">05 / Get in touch</p>
+            <h2>Have a good problem to solve?</h2>
+            <p>I'm always glad to talk about building, learning, and ideas worth bringing to life.</p>
+            <div class="contact-links">
+              <a class="button primary" href="mailto:omkarp2541@gmail.com">Email me ↗</a>
+              <a class="button" href="https://www.linkedin.com/in/omkar-pawar-dev/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a class="button" href="https://github.com/Omkar-Pawar-dev" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a class="button" href="https://github.com/Omgp9308" target="_blank" rel="noreferrer">More GitHub ↗</a>
+            </div>
+            <p style="margin:20px 0 0;font-size:12px">Also reach me at <a href="mailto:omkarpawar.rmdstic.it@gmail.com">omkarpawar.rmdstic.it@gmail.com</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="shell footer-row"><span>© <span id="year"></span> Omkar Pawar · Made with curiosity.</span><a class="back-top" href="#top">Back to top ↑</a></div>
+    </footer>
     <script>
+      const root = document.documentElement;
       const themeToggle = document.getElementById("theme-toggle");
-      const themeLabel = document.getElementById("theme-label");
-      const savedTheme = localStorage.getItem("resume-theme");
-      if (savedTheme === "dark") document.documentElement.classList.add("dark");
+      const menuToggle = document.getElementById("menu-toggle");
+      const navLinks = document.getElementById("nav-links");
+      const header = document.getElementById("site-header");
+      const progressBar = document.getElementById("progress-bar");
+
+      try {
+        if (localStorage.getItem("portfolio-theme") === "light") root.classList.add("light");
+      } catch (error) {
+        console.warn("Theme preference could not be loaded.", error);
+      }
 
       function updateThemeControl() {
-        const isDark = document.documentElement.classList.contains("dark");
-        themeToggle.setAttribute("aria-pressed", String(isDark));
-        themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
-        themeLabel.textContent = isDark ? "Light mode" : "Dark mode";
+        const isLight = root.classList.contains("light");
+        themeToggle.setAttribute("aria-pressed", String(isLight));
+        themeToggle.setAttribute("aria-label", `Switch to ${isLight ? "dark" : "light"} theme`);
       }
 
       themeToggle.addEventListener("click", () => {
-        const isDark = document.documentElement.classList.toggle("dark");
-        localStorage.setItem("resume-theme", isDark ? "dark" : "light");
+        const isLight = root.classList.toggle("light");
+        try {
+          localStorage.setItem("portfolio-theme", isLight ? "light" : "dark");
+        } catch (error) {
+          console.warn("Theme preference could not be saved.", error);
+        }
         updateThemeControl();
       });
       updateThemeControl();
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      });
+      navLinks.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          navLinks.classList.remove("open");
+          menuToggle.setAttribute("aria-expanded", "false");
+          menuToggle.setAttribute("aria-label", "Open navigation menu");
+        }
+      });
+
+      const filterButtons = document.querySelectorAll(".filter-button");
+      const projectCards = document.querySelectorAll(".project-card");
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const filter = button.dataset.filter;
+          filterButtons.forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+          projectCards.forEach((card) => {
+            card.hidden = filter !== "all" && card.dataset.category !== filter;
+          });
+        });
+      });
+
+      const revealItems = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add("visible"));
+      }
+
+      const sectionLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+      const sectionObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          sectionLinks.forEach((link) => {
+            const isCurrent = link.getAttribute("href") === `#${entry.target.id}`;
+            if (isCurrent) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+            link.classList.toggle("active", isCurrent);
+          });
+        });
+      }, { rootMargin: "-35% 0px -55% 0px" });
+      document.querySelectorAll("main section[id]").forEach((section) => sectionObserver.observe(section));
+
+      let scrollTicking = false;
+      function updateScrollState() {
+        const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollable > 0 ? window.scrollY / scrollable * 100 : 0;
+        progressBar.style.width = `${progress}%`;
+        header.classList.toggle("scrolled", window.scrollY > 20);
+        scrollTicking = false;
+      }
+      window.addEventListener("scroll", () => {
+        if (!scrollTicking) {
+          window.requestAnimationFrame(updateScrollState);
+          scrollTicking = true;
+        }
+      }, { passive: true });
+      updateScrollState();
+      document.getElementById("year").textContent = new Date().getFullYear();
     </script>
   </body>
 </html>

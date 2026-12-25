@@ -44,7 +44,7 @@ Technical Team Head, **SAINT Student Committee** · Technical Team Member, **AWS
 
 ## Contact
 
-[Email](mailto:omkarpawar.rmdstic.it@gmail.com) · [GitHub repositories](https://github.com/Omkar-Pawar-dev?tab=repositories) · X / LinkedIn / YouTube: **@Omgp9308**
+[Email](mailto:omkarp2541@gmail.com) · [Additional email](mailto:omkarpawar.rmdstic.it@gmail.com) · [LinkedIn](https://www.linkedin.com/in/omkar-pawar-dev/) · [GitHub repositories](https://github.com/Omkar-Pawar-dev?tab=repositories)
 
 ---
 
