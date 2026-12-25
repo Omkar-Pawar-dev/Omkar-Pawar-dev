@@ -1,63 +1,51 @@
-<div align="center">
-  <img src="assets/profile-header.svg" alt="Omkar Pawar — software developer" width="100%">
-</div>
+# Omkar Pawar
 
-<div align="center">
-  <a href="https://github.com/Omkar-Pawar-dev/Omkar-Pawar-dev/blob/main/index.html"><strong>Resume site source ↗</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Omkar-Pawar-dev?tab=repositories">Explore my projects</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Omkar-Pawar-dev">GitHub profile</a>
-</div>
+**IT Engineering Student · Full-Stack Developer · AI-Orchestrated Website Builder**
 
-<br>
+I’m an Information Technology undergraduate at RMD Sinhgad School of Engineering (SPPU), Pune. My primary focus is building websites by orchestrating AI tools and workflows, with an emphasis on clean, deterministic results. I also work on full-stack apps, multiplayer projects, automation, and IoT prototypes.
 
-## A little about me
+## Featured project
 
-I’m **Omkar Pawar**, a developer who enjoys building practical software—from backend tools and full-stack apps to small hardware projects. I like turning a clear problem into something useful, thoughtfully designed, and easy to run.
+### [Host-Authoritative WebRTC Multiplayer Quiz Platform](https://github.com/Omkar-Pawar-dev/quiz-platform)
 
-## Selected work
+[**Play the live demo ↗**](https://omkar-pawar-dev.github.io/quiz-platform/) · [Source code ↗](https://github.com/Omkar-Pawar-dev/quiz-platform)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator">DBMS Assignment Generator ↗</a></h3>
-      <p>A containerized FastAPI and MySQL tool that generates randomized DBMS lab assignments, paginated PDFs, and ER diagrams.</p>
-      <sub>Python · FastAPI · MySQL · Docker</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Omkar-Pawar-dev/DigiBazaar">DigiBazaar ↗</a></h3>
-      <p>A full-stack e-commerce app with role-based access control and PayPal Sandbox integration.</p>
-      <sub>Node.js · Express · MySQL · EJS</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Omkar-Pawar-dev/TaskMaster-Pro">TaskMaster Pro ↗</a></h3>
-      <p>A role-based task manager with a shared dashboard and SQLite or PostgreSQL support.</p>
-      <sub>Flask · SQLite · PostgreSQL</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Omkar-Pawar-dev/IOT-mini-project">IoT Mini Project ↗</a></h3>
-      <p>A compact desktop study guide built around the NodeMCU ESP8266.</p>
-      <sub>C++ · ESP8266</sub>
-    </td>
-  </tr>
-</table>
+A deployed, low-latency multiplayer quiz inspired by Giga Quizzes. It features per-question multipliers, Fastest Finger First scoring, and no persistent user data storage.
 
-## What I work with
+`WebRTC` `Node.js` `GitHub Pages` `Metered Open Relay TURN` `HTML` `JavaScript`
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-</p>
+## Other selected work
 
-## Find me
+- **[GRAMODYOG.AI](https://github.com/Omkar-Pawar-dev/GRAMODYOG-)** — Team ACRIOS project for SIH 2026 and AVISHKAR 2026: a multilingual AI business-advisory assistant and financial scheme router for rural micro-entrepreneurs.<br>
+  `n8n` · `Hugging Face` · `OpenRouter` · `NLP` · `OpenStreetMap Overpass API`
+- **[DIGIbazaar](https://github.com/Omkar-Pawar-dev/DigiBazaar)** — Full-stack e-commerce app with role-based access, product search, cart, and order tracking.<br>
+  `Node.js` · `Express.js` · `MySQL` · `JavaScript`
+- **[TaskMaster Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro)** — Task-management web app with CRUD workflows and four role levels: Guest, Standard, Manager, and Superadmin.<br>
+  `Python` · `Flask` · `SQLAlchemy`
+- **[DBMS Assignment Generator](https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator)** — Generates DBMS lab assignments, paginated PDFs, and ER diagrams from a containerized API.<br>
+  `Python` · `FastAPI` · `MySQL` · `Docker`
+- **[IoT Mini Project](https://github.com/Omkar-Pawar-dev/IOT-mini-project)** — NodeMCU ESP8266 prototype repurposed as a compact desktop study guide.<br>
+  `C++` · `ESP8266`
 
-The best place to see what I’m building is [my repositories](https://github.com/Omkar-Pawar-dev?tab=repositories). For a quick introduction, explore the [resume site source](https://github.com/Omkar-Pawar-dev/Omkar-Pawar-dev/blob/main/index.html).
+## Toolkit
+
+**Languages:** Python, C, C++, JavaScript, SQL, PL/SQL, Bash<br>
+**Web & backend:** Node.js, Express.js, React, Flask, SQLAlchemy, HTML, CSS, Tailwind CSS, Bootstrap<br>
+**AI orchestration & tools:** n8n, Hugging Face, OpenRouter, NVIDIA NIM, PyTorch, scikit-learn, pandas, NumPy<br>
+**Databases & infrastructure:** MySQL, PostgreSQL, MongoDB, Docker, Git, Render, Vercel, GitHub Pages<br>
+**IoT:** NodeMCU ESP8266, ESP32, HC-SR04, Blynk IoT
+
+## Education & campus
+
+**B.E. in Information Technology** · RMD Sinhgad School of Engineering (RMDSTIC)<br>
+Savitribai Phule Pune University (SPPU) · Expected 2028
+
+Technical Team Head, **SAINT Student Committee** · Technical Team Member, **AWS Student Builder Group**
+
+## Contact
+
+[Email](mailto:omkarpawar.rmdstic.it@gmail.com) · [GitHub repositories](https://github.com/Omkar-Pawar-dev?tab=repositories) · X / LinkedIn / YouTube: **@Omgp9308**
+
+---
+
+The [resume site source](https://github.com/Omkar-Pawar-dev/Omkar-Pawar-dev/blob/main/index.html) includes a print-friendly resume.

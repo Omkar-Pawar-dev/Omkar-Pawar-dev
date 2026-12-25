@@ -1,310 +1,193 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="light">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#0b1220">
-    <meta name="description" content="Omkar Pawar — developer building practical software across backend, full-stack, and IoT projects.">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230b1220'/%3E%3Ctext x='50' y='67' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='42' fill='%2373e3ca'%3EOP%3C/text%3E%3C/svg%3E">
-    <title>Omkar Pawar — Developer</title>
+    <meta name="theme-color" content="#f8fafc">
+    <meta name="description" content="Omkar Pawar — IT engineering student and full-stack developer focused on orchestrating AI tools to build websites.">
+    <title>Omkar Pawar | Developer Resume</title>
+    <script>
+      tailwind = { config: { darkMode: "class" } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-      :root {
-        color-scheme: dark;
-        --bg: #0b1220;
-        --panel: rgba(17, 27, 44, .78);
-        --line: rgba(157, 184, 207, .15);
-        --text: #eef5fa;
-        --muted: #a6b5c4;
-        --mint: #73e3ca;
-        --blue: #8abfff;
-        --max: 1080px;
-      }
-
-      * { box-sizing: border-box; }
-      html { scroll-behavior: smooth; }
-      body {
-        margin: 0;
-        background:
-          radial-gradient(ellipse at 80% 4%, rgba(39, 125, 133, .2), transparent 33rem),
-          radial-gradient(ellipse at 6% 19%, rgba(45, 75, 144, .17), transparent 30rem),
-          var(--bg);
-        color: var(--text);
-        font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        -webkit-font-smoothing: antialiased;
-      }
-
-      a { color: inherit; }
-      a:focus-visible { outline: 2px solid var(--mint); outline-offset: 4px; }
-      .shell { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
-
-      header { padding: 28px 0; }
-      nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-      .brand { color: var(--text); font-size: 15px; font-weight: 700; letter-spacing: .04em; text-decoration: none; }
-      .brand span { color: var(--mint); }
-      .nav-links { display: flex; gap: 26px; }
-      .nav-links a { color: var(--muted); font-size: 13px; text-decoration: none; }
-      .nav-links a:hover, .text-link:hover { color: var(--mint); }
-
-      .hero {
-        min-height: 550px;
-        display: grid;
-        grid-template-columns: 1.25fr .75fr;
-        align-items: center;
-        gap: 42px;
-        padding: 76px 0 84px;
-      }
-      .eyebrow {
-        display: inline-flex;
-        align-items: center;
-        gap: 9px;
-        color: var(--mint);
-        font: 12px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
-        letter-spacing: .13em;
-        text-transform: uppercase;
-      }
-      .status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 14px rgba(115, 227, 202, .75); }
-      h1 { max-width: 650px; margin: 20px 0 18px; font-size: clamp(48px, 7vw, 78px); line-height: 1.02; letter-spacing: -.065em; }
-      h1 span { color: var(--mint); }
-      .intro { max-width: 560px; color: #bdc9d5; font-size: 18px; line-height: 1.8; }
-      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
-      .button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        min-height: 46px;
-        padding: 0 18px;
-        border: 1px solid var(--line);
-        border-radius: 8px;
-        color: var(--text);
-        font-size: 14px;
-        font-weight: 650;
-        text-decoration: none;
-        transition: transform .2s ease, border-color .2s ease, background .2s ease;
-      }
-      .button:hover { transform: translateY(-2px); border-color: rgba(115, 227, 202, .55); }
-      .button.primary { border-color: transparent; background: var(--mint); color: #0b1a22; }
-      .button.primary:hover { background: #9af1dc; }
-
-      .orbit-card {
-        position: relative;
-        display: grid;
-        aspect-ratio: 1;
-        max-width: 340px;
-        place-items: center;
-        justify-self: end;
-        width: 100%;
-        border: 1px solid var(--line);
-        border-radius: 50%;
-        background: radial-gradient(circle, rgba(49, 107, 119, .27), rgba(16, 26, 43, .28) 63%, transparent 64%);
-      }
-      .orbit-card::before, .orbit-card::after {
-        position: absolute;
-        content: "";
-        border: 1px solid rgba(128, 182, 200, .18);
-        border-radius: 50%;
-      }
-      .orbit-card::before { inset: 12%; }
-      .orbit-card::after { inset: 25%; }
-      .monogram {
-        display: grid;
-        width: 112px;
-        height: 112px;
-        place-items: center;
-        border: 1px solid rgba(115, 227, 202, .42);
-        border-radius: 30px;
-        background: linear-gradient(145deg, rgba(71, 157, 151, .3), rgba(26, 51, 74, .78));
-        color: #dffff7;
-        font-size: 42px;
-        font-weight: 750;
-        letter-spacing: -.09em;
-        transform: rotate(-8deg);
-        box-shadow: 0 16px 60px rgba(64, 189, 168, .16);
-      }
-      .orbit-label {
-        position: absolute;
-        display: inline-flex;
-        gap: 8px;
-        align-items: center;
-        padding: 8px 12px;
-        border: 1px solid var(--line);
-        border-radius: 99px;
-        background: #101b2b;
-        color: #d1dce6;
-        font: 11px ui-monospace, SFMono-Regular, Menlo, monospace;
-      }
-      .orbit-label.one { top: 17%; right: 1%; }
-      .orbit-label.two { bottom: 18%; left: -4%; }
-      .orbit-label.three { right: 2%; bottom: 12%; }
-      .orbit-label i { width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
-
-      section { padding: 54px 0; border-top: 1px solid var(--line); }
-      .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
-      .section-kicker { margin: 0 0 7px; color: var(--mint); font: 11px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .14em; text-transform: uppercase; }
-      h2 { margin: 0; font-size: clamp(26px, 4vw, 34px); letter-spacing: -.04em; }
-      .section-note { max-width: 430px; margin: 0; color: var(--muted); font-size: 14px; }
-      .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-      .project {
-        min-height: 220px;
-        padding: 24px;
-        border: 1px solid var(--line);
-        border-radius: 12px;
-        background: linear-gradient(145deg, rgba(20, 32, 50, .88), rgba(14, 23, 38, .76));
-        text-decoration: none;
-        transition: border-color .2s ease, transform .2s ease, background .2s ease;
-      }
-      .project:hover { transform: translateY(-3px); border-color: rgba(115, 227, 202, .4); background: rgba(21, 38, 54, .94); }
-      .project-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-      .project-type { color: var(--mint); font: 10px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .1em; text-transform: uppercase; }
-      .arrow { color: var(--blue); font-size: 19px; }
-      h3 { margin: 18px 0 8px; font-size: 19px; letter-spacing: -.025em; }
-      .project p { min-height: 52px; margin: 0; color: var(--muted); font-size: 13px; }
-      .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 17px; }
-      .tag { padding: 4px 8px; border: 1px solid rgba(157, 184, 207, .13); border-radius: 5px; color: #aebdcc; font: 10px ui-monospace, SFMono-Regular, Menlo, monospace; }
-
-      .toolkit { display: flex; flex-wrap: wrap; gap: 10px; }
-      .tool {
-        padding: 10px 14px;
-        border: 1px solid var(--line);
-        border-radius: 7px;
-        background: rgba(17, 27, 44, .55);
-        color: #d0dce6;
-        font-size: 13px;
-      }
-      .closing {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 30px;
-        padding: 30px;
-        border: 1px solid rgba(115, 227, 202, .2);
-        border-radius: 14px;
-        background: linear-gradient(110deg, rgba(32, 84, 85, .24), rgba(20, 34, 51, .66));
-      }
-      .closing h2 { font-size: 25px; }
-      .closing p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
-      footer { display: flex; justify-content: space-between; gap: 20px; padding: 34px 0 42px; color: #8495a6; font-size: 12px; }
-      .text-link { color: #c7d6e2; text-decoration: none; }
-
-      @media (max-width: 720px) {
-        .shell { width: min(100% - 32px, var(--max)); }
-        .nav-links { gap: 14px; }
-        .nav-links a { font-size: 12px; }
-        .hero { min-height: auto; grid-template-columns: 1fr; gap: 42px; padding: 68px 0 62px; }
-        .orbit-card { width: min(75vw, 280px); justify-self: center; }
-        .monogram { width: 94px; height: 94px; font-size: 36px; }
-        .section-head { align-items: start; flex-direction: column; gap: 10px; }
-        .closing { align-items: start; flex-direction: column; }
-      }
-      @media (max-width: 520px) {
-        .nav-links a:first-child { display: none; }
-        .project-grid { grid-template-columns: 1fr; }
-        .project { min-height: 0; }
-        .project p { min-height: 0; }
-        .orbit-label.two { left: -2%; }
-        footer { flex-direction: column; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+      @media print {
+        @page { size: A4; margin: 10mm 11mm; }
+        html, body { background: #fff !important; color: #111827 !important; }
+        body { font-size: 9pt !important; line-height: 1.35 !important; }
+        .resume { width: 100% !important; max-width: none !important; padding: 0 !important; }
+        .resume > .grid { grid-template-columns: 220px minmax(0, 1fr) !important; gap: 12px !important; }
+        .controls, .screen-only { display: none !important; }
+        .print-ink, .print-ink * { color: #111827 !important; }
+        .print-muted, .print-muted * { color: #374151 !important; }
+        .print-border { border-color: #cbd5e1 !important; }
+        .print-surface { background: #fff !important; }
+        a { text-decoration: none !important; }
+        a[href^="http"]::after { content: none !important; }
+        section, article, .keep-together { break-inside: avoid; }
+        .projects { gap: 5px !important; }
+        .project { padding: 6px 8px !important; }
+        h1 { font-size: 24pt !important; }
+        h2 { font-size: 11pt !important; }
+        h3 { font-size: 9pt !important; }
+        .print-tight { gap: 7px !important; }
+        .print-small { font-size: 8pt !important; }
+        .print-hide-empty { display: none !important; }
       }
     </style>
   </head>
-  <body>
-    <header class="shell">
-      <nav aria-label="Main navigation">
-        <a class="brand" href="#top">OMKAR<span>.</span></a>
-        <div class="nav-links">
-          <a href="#work">Selected work</a>
-          <a href="#toolkit">Toolkit</a>
-          <a href="#contact">Contact</a>
-        </div>
-      </nav>
+  <body class="bg-slate-100 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <header class="resume mx-auto flex max-w-6xl items-center justify-end gap-2 px-4 py-4 sm:px-6 lg:px-8 controls">
+      <button id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"
+        class="rounded-md border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-sky-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800">
+        <span id="theme-label">Dark mode</span>
+      </button>
+      <button type="button" onclick="window.print()"
+        class="rounded-md bg-slate-900 px-3 py-2 text-sm font-semibold text-white hover:bg-slate-700 focus:outline-none focus:ring-2 focus:ring-sky-600 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white">
+        Download / Print PDF
+      </button>
     </header>
 
-    <main id="top" class="shell">
-      <section class="hero" aria-labelledby="intro-title" style="border-top: 0">
-        <div>
-          <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span>Developer · builder · problem solver</div>
-          <h1 id="intro-title">Hello, I’m<br><span>Omkar Pawar.</span></h1>
-          <p class="intro">I build practical software across backend systems, full-stack applications, and IoT. I enjoy taking an idea from a real-world problem to a useful, well-crafted solution.</p>
-          <div class="actions">
-            <a class="button primary" href="#work">Explore selected work <span aria-hidden="true">&nbsp;↘</span></a>
-            <a class="button" href="https://github.com/Omkar-Pawar-dev">Visit my GitHub <span aria-hidden="true">&nbsp;↗</span></a>
-          </div>
-        </div>
-        <div class="orbit-card" aria-hidden="true">
-          <div class="monogram">OP</div>
-          <span class="orbit-label one"><i></i>BACKEND</span>
-          <span class="orbit-label two"><i></i>FULL-STACK</span>
-          <span class="orbit-label three"><i></i>IOT</span>
-        </div>
-      </section>
+    <main class="resume mx-auto max-w-6xl px-4 pb-8 sm:px-6 lg:px-8">
+      <div class="grid gap-5 lg:grid-cols-[250px_minmax(0,1fr)]">
+        <aside aria-label="Contact, skills, and education" class="space-y-5">
+          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <p class="mb-2 font-mono text-xs font-semibold uppercase tracking-[0.18em] text-sky-700 dark:text-sky-400 print-muted">Developer resume</p>
+            <h1 class="text-3xl font-bold tracking-tight text-slate-950 dark:text-white print-ink">Omkar Pawar</h1>
+            <p class="mt-2 text-sm font-medium leading-5 text-slate-700 dark:text-slate-300 print-muted">IT Engineering Student | Full-Stack Developer | AI-Orchestrated Website Builder</p>
+            <div class="mt-4 space-y-2 border-t border-slate-200 pt-4 text-sm dark:border-slate-700 print-border print-small">
+              <p class="text-slate-600 dark:text-slate-300 print-muted">Kalewadi, Pimpri-Chinchwad (PCMC), Pune, Maharashtra, India</p>
+              <p><a class="break-all font-medium text-sky-800 underline decoration-slate-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-slate-600 print-ink" href="mailto:omkarpawar.rmdstic.it@gmail.com">omkarpawar.rmdstic.it@gmail.com</a></p>
+              <p><a class="font-medium text-sky-800 underline decoration-slate-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-slate-600 print-ink" href="https://github.com/Omkar-Pawar-dev">github.com/Omkar-Pawar-dev</a></p>
+              <p class="text-slate-600 dark:text-slate-300 print-muted">GitHub (secondary): <a class="underline decoration-slate-300 underline-offset-2 print-ink" href="https://github.com/Omgp9308">github.com/Omgp9308</a></p>
+              <p class="text-slate-600 dark:text-slate-300 print-muted">X / Twitter · LinkedIn · YouTube: <span class="font-medium text-slate-800 dark:text-slate-100 print-ink">@Omgp9308</span></p>
+            </div>
+          </section>
 
-      <section id="work" aria-labelledby="work-title">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">A few things I’ve built</p>
-            <h2 id="work-title">Selected work</h2>
-          </div>
-          <p class="section-note">A cross-section of projects in backend development, full-stack apps, and connected devices. Each card links to its source.</p>
-        </div>
-        <div class="project-grid">
-          <a class="project" href="https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator">
-            <div class="project-top"><span class="project-type">Backend · Developer tools</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>DBMS Assignment Generator</h3>
-            <p>Generates randomized DBMS lab assignments, paginated PDFs, and ER diagrams from a containerized API.</p>
-            <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">MySQL</span><span class="tag">Docker</span></div>
-          </a>
-          <a class="project" href="https://github.com/Omkar-Pawar-dev/DigiBazaar">
-            <div class="project-top"><span class="project-type">Full-stack · E-commerce</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>DigiBazaar</h3>
-            <p>An e-commerce application with role-based access control and PayPal Sandbox integration.</p>
-            <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">MySQL</span><span class="tag">EJS</span></div>
-          </a>
-          <a class="project" href="https://github.com/Omkar-Pawar-dev/TaskMaster-Pro">
-            <div class="project-top"><span class="project-type">Backend · Web app</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>TaskMaster Pro</h3>
-            <p>A role-based task manager with a shared dashboard, automatic cleanup, and flexible database support.</p>
-            <div class="tags"><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">PostgreSQL</span></div>
-          </a>
-          <a class="project" href="https://github.com/Omkar-Pawar-dev/IOT-mini-project">
-            <div class="project-top"><span class="project-type">IoT · Embedded</span><span class="arrow" aria-hidden="true">↗</span></div>
-            <h3>IoT Mini Project</h3>
-            <p>A compact desktop study guide built with the NodeMCU ESP8266, shared as reproducible project source.</p>
-            <div class="tags"><span class="tag">C++</span><span class="tag">ESP8266</span></div>
-          </a>
-        </div>
-      </section>
+          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <h2 class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Technical skills</h2>
+            <dl class="space-y-3 text-xs leading-5 print-small">
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Languages</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Python, C, C++, JavaScript, SQL, PL/SQL, Bash</dd></div>
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Web &amp; backend</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Node.js, Express.js, React, Flask, SQLAlchemy, HTML5, CSS3, Tailwind CSS, Bootstrap 5</dd></div>
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Databases</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">MySQL, PostgreSQL, MongoDB</dd></div>
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">AI, automation &amp; tools</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">PyTorch, scikit-learn, pandas, NumPy, n8n, Hugging Face, OpenRouter, NVIDIA NIM, Docker, Git, GitHub</dd></div>
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Hardware &amp; IoT</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">NodeMCU ESP8266, ESP32, HC-SR04 ultrasonic sensors, Blynk IoT</dd></div>
+              <div><dt class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Cloud &amp; deployment</dt><dd class="text-slate-600 dark:text-slate-300 print-muted">Render, Vercel, GitHub Pages; Cloudflare Workers and Oracle Cloud Infrastructure (exploring)</dd></div>
+            </dl>
+          </section>
 
-      <section id="toolkit" aria-labelledby="toolkit-title">
-        <div class="section-head">
-          <div>
-            <p class="section-kicker">Tools I’ve used in my projects</p>
-            <h2 id="toolkit-title">My toolkit</h2>
-          </div>
-        </div>
-        <div class="toolkit" aria-label="Technologies">
-          <span class="tool">Python</span><span class="tool">FastAPI</span><span class="tool">Flask</span>
-          <span class="tool">Node.js</span><span class="tool">Express</span><span class="tool">TypeScript</span>
-          <span class="tool">MySQL</span><span class="tool">SQLite</span><span class="tool">PostgreSQL</span>
-          <span class="tool">Docker</span><span class="tool">C++</span><span class="tool">ESP8266</span>
-        </div>
-      </section>
+          <section class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <h2 class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Education</h2>
+            <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">B.E. in Information Technology</h3>
+            <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">RMD Sinhgad School of Engineering (RMDSTIC), Warje, Pune</p>
+            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">Savitribai Phule Pune University (SPPU) · 2024 Pattern</p>
+            <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted">Expected graduation: 2028 · Third Year, Semester 5</p>
+            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted"><span class="font-semibold text-slate-800 dark:text-slate-100 print-ink">SGPAs, first 4 semesters:</span> 9.27, 9.0, 7.95, 8.95</p>
+            <p class="mt-2 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted"><span class="font-semibold text-slate-800 dark:text-slate-100 print-ink">Coursework:</span> Operating Systems, AI &amp; Machine Learning, Theory of Computation, IoT, Advanced DBMS (PEC), IPR &amp; Cyber Laws (OE)</p>
+          </section>
+        </aside>
 
-      <section id="contact" aria-labelledby="contact-title">
-        <div class="closing">
-          <div>
-            <p class="section-kicker">Let’s connect</p>
-            <h2 id="contact-title">Curious about what I’m building?</h2>
-            <p>Browse my repositories to explore more projects and their source.</p>
-          </div>
-          <a class="button primary" href="https://github.com/Omkar-Pawar-dev?tab=repositories">Find me on GitHub <span aria-hidden="true">&nbsp;↗</span></a>
+        <div class="space-y-5">
+          <section aria-labelledby="summary-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <h2 id="summary-heading" class="mb-2 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Professional summary</h2>
+            <p class="text-sm leading-6 text-slate-700 dark:text-slate-300 print-muted print-small">Information Technology engineering undergraduate at RMD Sinhgad School of Engineering (SPPU), primarily focused on building websites and full-stack applications by orchestrating AI tools and workflows. I value clean, deterministic architectures and practical technical execution, with additional project experience in automation and IoT. Technical Team Head at the SAINT Student Committee and Technical Team Member at the AWS Student Builder Group.</p>
+          </section>
+
+          <section aria-labelledby="projects-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <div class="mb-3 flex items-baseline justify-between gap-3">
+              <h2 id="projects-heading" class="text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Featured projects</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 print-muted">Selected technical work</p>
+            </div>
+            <div class="projects grid gap-2 sm:grid-cols-2">
+              <article class="project keep-together rounded-md border border-sky-300 bg-sky-50/70 p-4 dark:border-sky-800 dark:bg-slate-800/70 print-border print-surface sm:col-span-2">
+                <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                  <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Host-Authoritative WebRTC Multiplayer Quiz Platform</h3>
+                  <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-sky-800 dark:text-sky-300 print-muted">Deployed · Live demo</span>
+                </div>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">A low-latency multiplayer quiz platform inspired by Giga Quizzes, featuring per-question multipliers, Fastest Finger First scoring, and no persistent user data storage.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">WebRTC · Node.js · GitHub Pages · Metered Open Relay TURN · HTML/JS</p>
+                <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium">
+                  <a class="text-sky-800 underline decoration-sky-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-sky-700 print-ink" href="https://omkar-pawar-dev.github.io/quiz-platform/">Play the live demo ↗</a>
+                  <a class="text-sky-800 underline decoration-sky-300 underline-offset-2 hover:text-sky-600 dark:text-sky-300 dark:decoration-sky-700 print-ink" href="https://github.com/Omkar-Pawar-dev/quiz-platform">View source ↗</a>
+                </div>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">GRAMODYOG.AI <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">(Team ACRIOS) — SIH 2026 &amp; AVISHKAR 2026</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built an NLP-powered multilingual AI business advisory assistant and deterministic financial scheme router for rural micro-entrepreneurs using Window Buffer Memory and geospatial querying.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">n8n · Hugging Face · OpenRouter APIs · NLP · OpenStreetMap Overpass API</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">DIGIbazaar — Full-Stack E-Commerce Web App <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Mar 2026</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Developed a full-stack e-commerce platform with role-based access control, product search, shopping cart, and order tracking.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">HTML5 · CSS3 · JavaScript · Node.js · Express.js · MySQL</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">TaskMaster Pro — RBAC Task Management App <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Feb 2026</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built and deployed a CRUD web application implementing four-level role-based access control: Guest, Standard, Manager, and Superadmin.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Python · Flask · SQLAlchemy</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Full-Stack Timetable Scheduler <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Sep 2025</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Created a constraint satisfaction solver-based scheduling web application with separate frontend and backend cloud deployments.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Flask · SQLAlchemy · React · Bootstrap · Render · Vercel</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Smart Water Tank Monitor &amp; Desktop Study Guide (IoT) <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Oct–Dec 2026</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Built an IoT telemetry prototype with ultrasonic level sensing and buzzer/LED alerts, then repurposed the setup into a compact desktop study guide.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">NodeMCU ESP8266 · HC-SR04 Ultrasonic Sensor · Blynk IoT</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Automated Lab Compilation Pipeline <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Jul 2026</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Engineered a localized pipeline to dynamically generate SQL scripts, terminal logs, SVG ER diagrams, and formatted PDF lab submissions.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Python · MySQL · Docker · SVG · LaTeX/PDF</p>
+              </article>
+              <article class="project rounded-md border border-slate-200 p-3 dark:border-slate-700 print-border keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">ClinicChatBot &amp; Visual Search Engine <span class="font-normal text-slate-500 dark:text-slate-400 print-muted">· Jul 2025</span></h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Deployed a rule-based clinic appointment and token management chatbot alongside a PyTorch-based visual search engine project.</p>
+                <p class="mt-1 font-mono text-[10px] leading-4 text-slate-500 dark:text-slate-400 print-muted">Node.js · PyTorch · Render</p>
+              </article>
+            </div>
+          </section>
+
+          <section aria-labelledby="leadership-heading" class="rounded-lg border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-slate-900 print-surface print-border">
+            <h2 id="leadership-heading" class="mb-3 text-sm font-bold uppercase tracking-wider text-slate-900 dark:text-white print-ink">Leadership &amp; campus involvement</h2>
+            <div class="space-y-3">
+              <article class="keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Technical Team Head — SAINT Student Committee, RMDSTIC</h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Led technical operations, volunteer coordination, and interactive icebreaker sessions for the First-Year (FE) Induction Program (IT &amp; ENTC) in Sept 2026 and Second-Year (SE) Induction in Aug 2026. Participated in digital safety awareness initiatives under the Cyber Guards program.</p>
+              </article>
+              <article class="keep-together">
+                <h3 class="text-sm font-semibold text-slate-900 dark:text-white print-ink">Technical Team Member — AWS Student Builder Group (SBG), RMDSTIC</h3>
+                <p class="mt-1 text-xs leading-5 text-slate-600 dark:text-slate-300 print-muted print-small">Contributing to the Technical department for cloud learning initiatives and hands-on technical sessions on campus.</p>
+              </article>
+            </div>
+          </section>
         </div>
-      </section>
+      </div>
+      <footer class="mt-5 border-t border-slate-200 pt-3 text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400 print-border print-muted">
+        <p>Omkar Pawar · Developer Resume</p>
+      </footer>
     </main>
 
-    <footer class="shell">
-      <span>© <span id="year">2026</span> Omkar Pawar</span>
-      <a class="text-link" href="https://github.com/Omkar-Pawar-dev">Built with curiosity · GitHub ↗</a>
-    </footer>
+    <script>
+      const themeToggle = document.getElementById("theme-toggle");
+      const themeLabel = document.getElementById("theme-label");
+      const savedTheme = localStorage.getItem("resume-theme");
+      if (savedTheme === "dark") document.documentElement.classList.add("dark");
+
+      function updateThemeControl() {
+        const isDark = document.documentElement.classList.contains("dark");
+        themeToggle.setAttribute("aria-pressed", String(isDark));
+        themeToggle.setAttribute("aria-label", `Switch to ${isDark ? "light" : "dark"} mode`);
+        themeLabel.textContent = isDark ? "Light mode" : "Dark mode";
+      }
+
+      themeToggle.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        localStorage.setItem("resume-theme", isDark ? "dark" : "light");
+        updateThemeControl();
+      });
+      updateThemeControl();
+    </script>
   </body>
 </html>
