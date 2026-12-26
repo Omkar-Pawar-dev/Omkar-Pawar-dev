@@ -1,0 +1,11 @@
+{
+ "page": "index.html",
+ "url": null,
+ "root": null,
+ "kind": "software",
+ "category": "IT engineering portfolio",
+ "primary": "View selected work",
+ "rounds": 4,
+ "start": "2026-12-26T08:36:27.605Z",
+ "by": "gate.mjs --start"
+}
