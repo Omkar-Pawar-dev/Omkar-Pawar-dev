@@ -16,16 +16,16 @@
 
 ## 📌 Top projects
 
+- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task manager with a shared dashboard, 48-hour automatic cleanup, Werkzeug password hashing, and SQLite/PostgreSQL support. · ★ 0 · Python
 - [quiz-platform](https://github.com/Omkar-Pawar-dev/quiz-platform) — A very simplified replica of Giga Quizzes. You can download it or just fork it and use it with the readme file. You can deploy it completely for free. There is no requirement for any signup or cards, other than Render and metered turn, which both are free, by the way. · ★ 0 · TypeScript
 - [DigiBazaar](https://github.com/Omkar-Pawar-dev/DigiBazaar) — Full-stack e-commerce web app built with Node.js, Express, MySQL, RBAC, and PayPal Sandbox integration. · ★ 0 · EJS
 - [DBMS-Assignment-3-Generator](https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator) — A containerized FastAPI and MySQL utility that dynamically generates, executes, and exports randomized, plagiarism-proof DBMS lab assignments as paginated PDFs and ER diagrams. · ★ 0 · Python
-- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task manager with a shared dashboard, 48-hour automatic cleanup, Werkzeug password hashing, and SQLite/PostgreSQL support. · ★ 0 · HTML
 - [GRAMODYOG-](https://github.com/Omkar-Pawar-dev/GRAMODYOG-) — SIH project · ★ 0
 - [IOT-mini-project](https://github.com/Omkar-Pawar-dev/IOT-mini-project) — An IoT mini-project built on the NodeMCU ESP8266 that functions as a compact desktop study guide, published as the reproducible source repository referenced in my coursework submission. · ★ 0 · C++
 
 ## 🧰 Stack
 
-`C++` · `EJS` · `HTML` · `Python` · `TypeScript`
+`C++` · `EJS` · `Python` · `TypeScript`
 
 ## 📊 By the numbers
 
