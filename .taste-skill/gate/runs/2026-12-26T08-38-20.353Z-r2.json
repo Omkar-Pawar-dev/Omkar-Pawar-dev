@@ -1,0 +1,450 @@
+{
+  "at": "2026-12-26T08:38:20.353Z",
+  "status": "fail",
+  "round": 2,
+  "quick": false,
+  "reused": false,
+  "page": "index.html",
+  "fingerprint": "29aa3f8e7a92a1d0",
+  "checkFingerprint": "29aa3f8e7a92a1d0",
+  "asks": [
+    {
+      "ask": "View selected work",
+      "id": "work",
+      "outcome": null,
+      "legacy": false,
+      "detail": "choose play, go, send, file or show",
+      "line": "View selected work -> outcome needed — choose play, go, send, file or show"
+    },
+    {
+      "ask": "Email Omkar",
+      "id": "contact",
+      "outcome": null,
+      "legacy": false,
+      "detail": "choose play, go, send, file or show",
+      "line": "Email Omkar -> outcome needed — choose play, go, send, file or show"
+    },
+    {
+      "ask": "Filter the work",
+      "id": "work",
+      "outcome": null,
+      "legacy": false,
+      "detail": "choose play, go, send, file or show",
+      "line": "Filter the work -> outcome needed — choose play, go, send, file or show"
+    }
+  ],
+  "fails": [
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Host-Authoritative Mu...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Host-Authoritative Mu...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"GRAMODYOG.AI\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"GRAMODYOG.AI\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"DIGIbazaar\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"DIGIbazaar\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"TaskMaster Pro\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"TaskMaster Pro\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Full-Stack Timetable ...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Full-Stack Timetable ...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Smart Water Tank Monitor\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Smart Water Tank Monitor\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Automated Lab Compila...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Automated Lab Compila...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"ClinicChatBot & Visua...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"ClinicChatBot & Visua...\""
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": ".taste-skill/copy.md: Shape \"Portfolio sequence\" is no shape of library/stories.json (claim-proofs, problem-turn, work-path, chapters, day-with-it, two-part-promise, letter, sequel, catalogue-argued, question-first, reader-rise)",
+      "fix": "write the dealt shape's id, or another from library/stories.json, and why the brief fits it (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Portfolio sequence\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x1: \"Portfolio sequence\""
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "copy-two-fragment",
+      "msg": "two-fragment headings \"X. Y.\": 2, budget 1",
+      "fix": "spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\"",
+      "exact": false,
+      "wheres": [
+        "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\""
+      ]
+    },
+    {
+      "check": "copy-em-dash",
+      "msg": "3 em dashes in the body (budget 2)",
+      "fix": "use a comma, a colon, parentheses or a full stop where each is natural (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-arrows",
+      "msg": "7 links or lines ending on a typed arrow",
+      "fix": "the label says where it goes; the kit draws the one arrow on the main button (svg.m-arrow) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke...",
+      "exact": false,
+      "wheres": [
+        "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke..."
+      ]
+    },
+    {
+      "check": "copy-numbered",
+      "msg": "11 step numbers",
+      "fix": "name each step in its own words, or by its hour or date; never 01, 02 counters (SKILL.md, Never) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-heading-label",
+      "msg": "a short line directly above a heading reads as a label",
+      "fix": "drop it, or move the words into the heading’s own line and type; never small caps or a tracked tiny line (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"IT engineering studen...\"",
+      "exact": false,
+      "wheres": [
+        "copy x1: \"IT engineering studen...\""
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": ".taste-skill/copy.md: Admission written as none",
+      "fix": "take a limit and an enemy from the brief or from a plain fact of the trade (closed Mondays, iPhone only, re-typing invoices) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Admission\"",
+      "exact": false,
+      "wheres": [
+        "copy x1: \"Admission\""
+      ]
+    },
+    {
+      "check": "motion-entrance-curve",
+      "msg": "an entrance runs on linear or the default ease: it starts and stops like a machine, or crawls in late",
+      "fix": "an ease-out: cubic-bezier(.16, 1, .3, 1) (var(--m-out-ease)), or let data-reveal do it (motion.js) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:300 .revea...\"",
+      "exact": false,
+      "wheres": [
+        "motion x1: \"index.html:300 .revea...\""
+      ]
+    },
+    {
+      "check": "motion-hover-snap",
+      "msg": "a hover changes colour, fill or position with no transition: it snaps",
+      "fix": "a transition on the part itself, for the property that changes: transition: background-color 150ms var(--m-ease) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x2: \"index.html:136 .butto...\", \"index.html:237 .filte...\"",
+      "exact": false,
+      "wheres": [
+        "motion x2: \"index.html:136 .butto...\", \"index.html:237 .filte...\""
+      ]
+    }
+  ],
+  "crashed": [
+    "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser closed its pipe))",
+    "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
+  ],
+  "seconds": {
+    "consistency": 0,
+    "layout": 0
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [
+    {
+      "check": "ask-outcome",
+      "msg": "\"View selected work\": choose play, go, send, file or show",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"View selected work\"",
+      "exact": false
+    },
+    {
+      "check": "ask-outcome",
+      "msg": "\"Email Omkar\": choose play, go, send, file or show",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Email Omkar\"",
+      "exact": false
+    },
+    {
+      "check": "ask-outcome",
+      "msg": "\"Filter the work\": choose play, go, send, file or show",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Filter the work\"",
+      "exact": false
+    }
+  ],
+  "quiet": [],
+  "open": [
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Host-Authoritative Mu...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Host-Authoritative Mu...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"GRAMODYOG.AI\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"GRAMODYOG.AI\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"DIGIbazaar\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"DIGIbazaar\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"TaskMaster Pro\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"TaskMaster Pro\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Full-Stack Timetable ...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Full-Stack Timetable ...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Smart Water Tank Monitor\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Smart Water Tank Monitor\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Automated Lab Compila...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"Automated Lab Compila...\""
+      ]
+    },
+    {
+      "check": "invented-work",
+      "msg": "This work name has no source in the brief or fact sheet.",
+      "fix": "Use the kind of work supplied by the brief. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"ClinicChatBot & Visua...\"",
+      "exact": true,
+      "ids": [
+        "invented-work"
+      ],
+      "wheres": [
+        "copy x1: \"ClinicChatBot & Visua...\""
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": ".taste-skill/copy.md: Shape \"Portfolio sequence\" is no shape of library/stories.json (claim-proofs, problem-turn, work-path, chapters, day-with-it, two-part-promise, letter, sequel, catalogue-argued, question-first, reader-rise)",
+      "fix": "write the dealt shape's id, or another from library/stories.json, and why the brief fits it (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Portfolio sequence\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x1: \"Portfolio sequence\""
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

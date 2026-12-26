@@ -1,0 +1,231 @@
+{
+  "at": "2026-12-26T08:38:56.384Z",
+  "status": "open",
+  "round": 3,
+  "quick": false,
+  "reused": false,
+  "page": "index.html",
+  "fingerprint": "56e016d40ca8082a",
+  "checkFingerprint": "56e016d40ca8082a",
+  "asks": [
+    {
+      "ask": "View selected work",
+      "id": "work",
+      "outcome": "show",
+      "legacy": false,
+      "state": "works",
+      "line": "View selected work -> show — works"
+    },
+    {
+      "ask": "Email Omkar",
+      "id": "contact",
+      "outcome": "send",
+      "legacy": false,
+      "state": "pretends",
+      "detail": "\"Email Omkar ↗\" leads to mailto:omkarp2541@gmail.com with no receiving form",
+      "line": "Email Omkar -> send — pretends: \"Email Omkar ↗\" leads to mailto:omkarp2541@gmail.com with no receiving form"
+    },
+    {
+      "ask": "Filter the work",
+      "id": "work",
+      "outcome": "show",
+      "legacy": false,
+      "state": "works",
+      "line": "Filter the work -> show — works"
+    }
+  ],
+  "fails": [
+    {
+      "check": "ask-outcome",
+      "msg": "\"Email Omkar\" at #contact: \"Email Omkar ↗\" leads to mailto:omkarp2541@gmail.com with no receiving form.",
+      "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy #contact (send)",
+      "exact": true,
+      "ids": [
+        "ask-outcome"
+      ],
+      "wheres": [
+        "copy #contact (send)"
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": ".taste-skill/copy.md: the voice card lacks Admission",
+      "fix": "fill every field from the brief before the page (references/copy.md, The copy notes): a gap goes to \"Client must supply\", never onto the page (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Admission\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \"Admission\""
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": "Missing story beats for catalogue-argued: range — the range in one view, as a picker or an index; example — one item opened as the example; remainder — the rest, one fact each; buying — why buy here: delivery, returns, trial; close — the close",
+      "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x5: \"range\", \"example\", \"remainder\", \"buying\", \"close\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x5: \"range\", \"example\", \"remainder\", \"buying\", \"close\""
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "copy-two-fragment",
+      "msg": "two-fragment headings \"X. Y.\": 2, budget 1",
+      "fix": "spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\"",
+      "exact": false,
+      "wheres": [
+        "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\""
+      ]
+    },
+    {
+      "check": "copy-em-dash",
+      "msg": "3 em dashes in the body (budget 2)",
+      "fix": "use a comma, a colon, parentheses or a full stop where each is natural (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-arrows",
+      "msg": "7 links or lines ending on a typed arrow",
+      "fix": "the label says where it goes; the kit draws the one arrow on the main button (svg.m-arrow) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke...",
+      "exact": false,
+      "wheres": [
+        "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke..."
+      ]
+    },
+    {
+      "check": "copy-numbered",
+      "msg": "11 step numbers",
+      "fix": "name each step in its own words, or by its hour or date; never 01, 02 counters (SKILL.md, Never) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-heading-label",
+      "msg": "a short line directly above a heading reads as a label",
+      "fix": "drop it, or move the words into the heading’s own line and type; never small caps or a tracked tiny line (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"IT engineering studen...\"",
+      "exact": false,
+      "wheres": [
+        "copy x1: \"IT engineering studen...\""
+      ]
+    },
+    {
+      "check": "motion-entrance-curve",
+      "msg": "an entrance runs on linear or the default ease: it starts and stops like a machine, or crawls in late",
+      "fix": "an ease-out: cubic-bezier(.16, 1, .3, 1) (var(--m-out-ease)), or let data-reveal do it (motion.js) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:301 .revea...\"",
+      "exact": false,
+      "wheres": [
+        "motion x1: \"index.html:301 .revea...\""
+      ]
+    },
+    {
+      "check": "motion-hover-snap",
+      "msg": "a hover changes colour, fill or position with no transition: it snaps",
+      "fix": "a transition on the part itself, for the property that changes: transition: background-color 150ms var(--m-ease) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:136 .butto...\"",
+      "exact": false,
+      "wheres": [
+        "motion x1: \"index.html:136 .butto...\""
+      ]
+    }
+  ],
+  "crashed": [
+    "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser closed its pipe))",
+    "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
+  ],
+  "seconds": {
+    "consistency": 0,
+    "layout": 0
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": [],
+  "open": [
+    {
+      "check": "ask-outcome",
+      "msg": "\"Email Omkar\" at #contact: \"Email Omkar ↗\" leads to mailto:omkarp2541@gmail.com with no receiving form.",
+      "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy #contact (send)",
+      "exact": true,
+      "ids": [
+        "ask-outcome"
+      ],
+      "wheres": [
+        "copy #contact (send)"
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": ".taste-skill/copy.md: the voice card lacks Admission",
+      "fix": "fill every field from the brief before the page (references/copy.md, The copy notes): a gap goes to \"Client must supply\", never onto the page (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Admission\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \"Admission\""
+      ]
+    },
+    {
+      "check": "copy-story",
+      "msg": "Missing story beats for catalogue-argued: range — the range in one view, as a picker or an index; example — one item opened as the example; remainder — the rest, one fact each; buying — why buy here: delivery, returns, trial; close — the close",
+      "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x5: \"range\", \"example\", \"remainder\", \"buying\", \"close\"",
+      "exact": true,
+      "ids": [
+        "copy-story"
+      ],
+      "wheres": [
+        "copy x5: \"range\", \"example\", \"remainder\", \"buying\", \"close\""
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

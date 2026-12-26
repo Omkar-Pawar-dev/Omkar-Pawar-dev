@@ -1,0 +1,531 @@
+{
+  "at": "2026-12-26T08:37:37.501Z",
+  "status": "fail",
+  "round": 1,
+  "quick": false,
+  "reused": false,
+  "page": "index.html",
+  "fingerprint": "0937e54a827da43a",
+  "checkFingerprint": "0937e54a827da43a",
+  "asks": [],
+  "fails": [
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"01 / About\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"01 / About\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"02 / How I work\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"02 / How I work\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"03 / Selected work\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"03 / Selected work\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"04 / Current focus\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"04 / Current focus\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"05 / Toolkit\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"05 / Toolkit\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"06 / Learning & leading\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"06 / Learning & leading\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CAMPUS LEADERSHIP\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CAMPUS LEADERSHIP\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CLOUD LEARNING\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CLOUD LEARNING\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CURRENTLY\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CURRENTLY\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"07 / Contact\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"07 / Contact\""
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": "no copy notes: .taste-skill/copy.md is missing beside the page (or one or two folders up)",
+      "fix": "before the page, copy the block in references/copy.md (The copy notes) to .taste-skill/copy.md and fill the fact sheet, the voice card and the draft (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \".taste-skill/copy.md\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \".taste-skill/copy.md\""
+      ]
+    },
+    {
+      "check": "brief-ask",
+      "msg": "the copy notes need an Asks: block with a mapping",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Asks:\"",
+      "exact": true,
+      "ids": [
+        "brief-ask"
+      ],
+      "wheres": [
+        "copy x1: \"Asks:\""
+      ]
+    },
+    {
+      "check": "motion-layout",
+      "msg": "a layout property animates (width, height, top, left, margin, padding): every frame reflows the page and the neighbours jump",
+      "fix": "move it with transform (translate, scale) or a clip-path, and fade with opacity (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:239 .proje...\"",
+      "exact": true,
+      "ids": [
+        "motion-layout"
+      ],
+      "wheres": [
+        "motion x1: \"index.html:239 .proje...\""
+      ]
+    },
+    {
+      "check": "signature-notes",
+      "where": ".taste-skill/copy.md",
+      "msg": "the notes name no signature move: the one thing a visitor will remember from this page, and how it is made",
+      "fix": "write one line in .taste-skill/copy.md: Signature: #<section id> | <what a visitor will remember, from the brief and your own idea, not from a list> | <how: the craft moves and tools it takes> (SKILL.md step 3)",
+      "widths": [],
+      "ids": [
+        "signature-notes"
+      ],
+      "wheres": [
+        ".taste-skill/copy.md"
+      ]
+    }
+  ],
+  "warns": [
+    {
+      "check": "copy-two-fragment",
+      "msg": "two-fragment headings \"X. Y.\": 2, budget 1",
+      "fix": "spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\"",
+      "exact": false,
+      "wheres": [
+        "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\""
+      ]
+    },
+    {
+      "check": "copy-em-dash",
+      "msg": "4 em dashes in the body (budget 2)",
+      "fix": "use a comma, a colon, parentheses or a full stop where each is natural (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-arrows",
+      "msg": "7 links or lines ending on a typed arrow",
+      "fix": "the label says where it goes; the kit draws the one arrow on the main button (svg.m-arrow) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke...",
+      "exact": false,
+      "wheres": [
+        "copy x7: \"Get in touch ↗\", \"Email Omkar ↗\", \"Open live ↗\", \"Source ↗\", \"Linke..."
+      ]
+    },
+    {
+      "check": "copy-numbered",
+      "msg": "11 step numbers",
+      "fix": "name each step in its own words, or by its hour or date; never 01, 02 counters (SKILL.md, Never) (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "(the copy)",
+      "exact": false,
+      "wheres": [
+        "(the copy)"
+      ]
+    },
+    {
+      "check": "copy-heading-label",
+      "msg": "a short line directly above a heading reads as a label",
+      "fix": "drop it, or move the words into the heading’s own line and type; never small caps or a tracked tiny line (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"IT engineering studen...\"",
+      "exact": false,
+      "wheres": [
+        "copy x1: \"IT engineering studen...\""
+      ]
+    },
+    {
+      "check": "motion-entrance-curve",
+      "msg": "an entrance runs on linear or the default ease: it starts and stops like a machine, or crawls in late",
+      "fix": "an ease-out: cubic-bezier(.16, 1, .3, 1) (var(--m-out-ease)), or let data-reveal do it (motion.js) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:300 .revea...\"",
+      "exact": false,
+      "wheres": [
+        "motion x1: \"index.html:300 .revea...\""
+      ]
+    },
+    {
+      "check": "motion-hover-snap",
+      "msg": "a hover changes colour, fill or position with no transition: it snaps",
+      "fix": "a transition on the part itself, for the property that changes: transition: background-color 150ms var(--m-ease) (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x2: \"index.html:136 .butto...\", \"index.html:237 .filte...\"",
+      "exact": false,
+      "wheres": [
+        "motion x2: \"index.html:136 .butto...\", \"index.html:237 .filte...\""
+      ]
+    }
+  ],
+  "crashed": [
+    "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser closed its pipe))",
+    "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
+  ],
+  "seconds": {
+    "consistency": 0,
+    "layout": 0
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": [],
+  "open": [
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"01 / About\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"01 / About\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"02 / How I work\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"02 / How I work\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"03 / Selected work\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"03 / Selected work\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"04 / Current focus\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"04 / Current focus\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"05 / Toolkit\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"05 / Toolkit\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"06 / Learning & leading\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"06 / Learning & leading\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CAMPUS LEADERSHIP\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CAMPUS LEADERSHIP\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CLOUD LEARNING\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CLOUD LEARNING\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"CURRENTLY\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"CURRENTLY\""
+      ]
+    },
+    {
+      "check": "copy-eyebrows",
+      "msg": "a label above a heading",
+      "fix": "drop it; if the page truly needs the words (a chapter a reader navigates), put them in the heading’s own line and type (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"07 / Contact\"",
+      "exact": true,
+      "ids": [
+        "copy-eyebrows"
+      ],
+      "wheres": [
+        "copy x1: \"07 / Contact\""
+      ]
+    },
+    {
+      "check": "copy-notes",
+      "msg": "no copy notes: .taste-skill/copy.md is missing beside the page (or one or two folders up)",
+      "fix": "before the page, copy the block in references/copy.md (The copy notes) to .taste-skill/copy.md and fill the fact sheet, the voice card and the draft (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \".taste-skill/copy.md\"",
+      "exact": true,
+      "ids": [
+        "copy-notes"
+      ],
+      "wheres": [
+        "copy x1: \".taste-skill/copy.md\""
+      ]
+    },
+    {
+      "check": "brief-ask",
+      "msg": "the copy notes need an Asks: block with a mapping",
+      "fix": "write each ask as \"- ask -> #id : outcome\" using play, go, send, file or show (references/copy-tells.md)",
+      "widths": [],
+      "from": "copy",
+      "where": "copy x1: \"Asks:\"",
+      "exact": true,
+      "ids": [
+        "brief-ask"
+      ],
+      "wheres": [
+        "copy x1: \"Asks:\""
+      ]
+    },
+    {
+      "check": "motion-layout",
+      "msg": "a layout property animates (width, height, top, left, margin, padding): every frame reflows the page and the neighbours jump",
+      "fix": "move it with transform (translate, scale) or a clip-path, and fade with opacity (references/motion.md)",
+      "widths": [],
+      "from": "motion",
+      "where": "motion x1: \"index.html:239 .proje...\"",
+      "exact": true,
+      "ids": [
+        "motion-layout"
+      ],
+      "wheres": [
+        "motion x1: \"index.html:239 .proje...\""
+      ]
+    },
+    {
+      "check": "signature-notes",
+      "where": ".taste-skill/copy.md",
+      "msg": "the notes name no signature move: the one thing a visitor will remember from this page, and how it is made",
+      "fix": "write one line in .taste-skill/copy.md: Signature: #<section id> | <what a visitor will remember, from the brief and your own idea, not from a list> | <how: the craft moves and tools it takes> (SKILL.md step 3)",
+      "widths": [],
+      "ids": [
+        "signature-notes"
+      ],
+      "wheres": [
+        ".taste-skill/copy.md"
+      ]
+    }
+  ],
+  "waivers": [],
+  "waived": []
+}

@@ -1,0 +1,297 @@
+{
+ "start": "2026-12-26T08:36:27.605Z",
+ "round": 4,
+ "idle": 0,
+ "errors": 4,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-26T08:37:37.502Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 14,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-26T08:38:20.353Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 9,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-26T08:38:56.389Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 3,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-26T08:39:24.237Z",
+   "mode": "reopen",
+   "from": "open",
+   "round": 3
+  },
+  {
+   "at": "2026-12-26T08:39:25.925Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 2,
+   "round": 4,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 4,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "software",
+  "category": "IT engineering portfolio",
+  "primary": "View selected work",
+  "rounds": 4,
+  "start": "2026-12-26T08:36:27.605Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "1a771357e8582bcf:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "latestRun": "gate/runs/2026-12-26T08-39-25.924Z-r4.json",
+ "fp": "1a771357e8582bcf",
+ "page": "index.html",
+ "found": {
+  "asks": [
+   {
+    "ask": "View selected work",
+    "id": "work",
+    "outcome": "show",
+    "legacy": false,
+    "state": "works",
+    "line": "View selected work -> show — works"
+   },
+   {
+    "ask": "Email Omkar",
+    "id": "contact",
+    "outcome": "send",
+    "legacy": false,
+    "state": "pretends",
+    "detail": "\"Email Omkar by email\" leads to mailto:omkarp2541@gmail.com with no receiving form",
+    "line": "Email Omkar -> send — pretends: \"Email Omkar by email\" leads to mailto:omkarp2541@gmail.com with no receiving form"
+   },
+   {
+    "ask": "Filter the work",
+    "id": "work",
+    "outcome": "show",
+    "legacy": false,
+    "state": "works",
+    "line": "Filter the work -> show — works"
+   }
+  ],
+  "fails": [
+   {
+    "check": "ask-outcome",
+    "msg": "\"Email Omkar\" at #contact: \"Email Omkar by email\" leads to mailto:omkarp2541@gmail.com with no receiving form.",
+    "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy #contact (send)",
+    "exact": true,
+    "ids": [
+     "ask-outcome"
+    ],
+    "wheres": [
+     "copy #contact (send)"
+    ]
+   },
+   {
+    "check": "copy-story",
+    "msg": "Missing story beats for catalogue-argued: remainder — the rest, one fact each",
+    "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"remainder\"",
+    "exact": true,
+    "ids": [
+     "copy-story"
+    ],
+    "wheres": [
+     "copy x1: \"remainder\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "copy-two-fragment",
+    "msg": "two-fragment headings \"X. Y.\": 2, budget 1",
+    "fix": "spend it once where it lands hardest; give the other headings a plain label, a claim or the thing they name (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\"",
+    "exact": false,
+    "wheres": [
+     "copy x2: \"Small decisions. Soli...\", \"Many tools. Clear thi...\""
+    ]
+   },
+   {
+    "check": "copy-em-dash",
+    "msg": "3 em dashes in the body (budget 2)",
+    "fix": "use a comma, a colon, parentheses or a full stop where each is natural (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false,
+    "wheres": [
+     "(the copy)"
+    ]
+   },
+   {
+    "check": "copy-arrows",
+    "msg": "5 links or lines ending on a typed arrow",
+    "fix": "the label says where it goes; the kit draws the one arrow on the main button (svg.m-arrow) (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x5: \"Get in touch ↗\", \"Open live ↗\", \"Source ↗\", \"LinkedIn ↗\", \"GitHub ↗\"",
+    "exact": false,
+    "wheres": [
+     "copy x5: \"Get in touch ↗\", \"Open live ↗\", \"Source ↗\", \"LinkedIn ↗\", \"GitHub ↗\""
+    ]
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "11 step numbers",
+    "fix": "name each step in its own words, or by its hour or date; never 01, 02 counters (SKILL.md, Never) (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false,
+    "wheres": [
+     "(the copy)"
+    ]
+   },
+   {
+    "check": "copy-heading-label",
+    "msg": "a short line directly above a heading reads as a label",
+    "fix": "drop it, or move the words into the heading’s own line and type; never small caps or a tracked tiny line (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"IT engineering studen...\"",
+    "exact": false,
+    "wheres": [
+     "copy x1: \"IT engineering studen...\""
+    ]
+   },
+   {
+    "check": "copy-notes",
+    "msg": ".taste-skill/copy.md: Admission written as none",
+    "fix": "take a limit and an enemy from the brief or from a plain fact of the trade (closed Mondays, iPhone only, re-typing invoices) (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x1: \"Admission\"",
+    "exact": false,
+    "wheres": [
+     "copy x1: \"Admission\""
+    ]
+   },
+   {
+    "check": "copy-story",
+    "msg": ".taste-skill/copy.md: the spine has 5 headings, the draft 7 H2 lines (5 out of order or reworded)",
+    "fix": "keep one order: the spine is the draft's H2 lines, the close included, in the order the page takes them (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "copy x4: \"1: spine \"Curiosity, ...\", \"2: spine \"The selecte...\", \"3: spine \"T...",
+    "exact": false,
+    "wheres": [
+     "copy x4: \"1: spine \"Curiosity, ...\", \"2: spine \"The selecte...\", \"3: spine \"T...",
+     "copy x5: \"\"Curiosity, tools, an...\", \"\"The selected work in...\", \"\"The work i..."
+    ]
+   },
+   {
+    "check": "motion-entrance-curve",
+    "msg": "an entrance runs on linear or the default ease: it starts and stops like a machine, or crawls in late",
+    "fix": "an ease-out: cubic-bezier(.16, 1, .3, 1) (var(--m-out-ease)), or let data-reveal do it (motion.js) (references/motion.md)",
+    "widths": [],
+    "from": "motion",
+    "where": "motion x1: \"index.html:301 .revea...\"",
+    "exact": false,
+    "wheres": [
+     "motion x1: \"index.html:301 .revea...\""
+    ]
+   },
+   {
+    "check": "motion-hover-snap",
+    "msg": "a hover changes colour, fill or position with no transition: it snaps",
+    "fix": "a transition on the part itself, for the property that changes: transition: background-color 150ms var(--m-ease) (references/motion.md)",
+    "widths": [],
+    "from": "motion",
+    "where": "motion x1: \"index.html:136 .butto...\"",
+    "exact": false,
+    "wheres": [
+     "motion x1: \"index.html:136 .butto...\""
+    ]
+   }
+  ],
+  "crashed": [
+   "consistency.mjs gave no report (exit 2: consistency: Chrome did not start (Browser.getVersion: the browser exited))",
+   "check.mjs could not run (exit 2: check: Chrome did not start (Browser.getVersion: the browser closed its pipe))"
+  ],
+  "seconds": {
+   "consistency": 0,
+   "layout": 0
+  },
+  "composed": null,
+  "licensed": [],
+  "report": [],
+  "quiet": []
+ },
+ "open": [
+  {
+   "check": "ask-outcome",
+   "msg": "\"Email Omkar\" at #contact: \"Email Omkar by email\" leads to mailto:omkarp2541@gmail.com with no receiving form.",
+   "fix": "Supply the fields and receiving endpoint, or open an email draft (the form's action a mailto:) whose button says the action and that an email opens (\"Book a table by email\"), with no line under it, and list the endpoint under Client must supply. (references/copy.md)",
+   "widths": [],
+   "from": "copy",
+   "where": "copy #contact (send)",
+   "exact": true,
+   "ids": [
+    "ask-outcome"
+   ],
+   "wheres": [
+    "copy #contact (send)"
+   ]
+  },
+  {
+   "check": "copy-story",
+   "msg": "Missing story beats for catalogue-argued: remainder — the rest, one fact each",
+   "fix": "On each spine line write beat: <id> | section: #id (the H1 line: the id of the hero section or of <main>; every other line: the id of its <section>). Short: quotes the client asking for a small page. (references/copy-tells.md)",
+   "widths": [],
+   "from": "copy",
+   "where": "copy x1: \"remainder\"",
+   "exact": true,
+   "ids": [
+    "copy-story"
+   ],
+   "wheres": [
+    "copy x1: \"remainder\""
+   ]
+  }
+ ],
+ "waived": [],
+ "ignoredWaivers": [],
+ "warnCount": 3,
+ "at": "2026-12-26T08:39:25.925Z",
+ "openTold": true,
+ "closedFp": "1a771357e8582bcf",
+ "baseMax": 3,
+ "reopened": 1,
+ "errorTold": null,
+ "setupTold": false
+}

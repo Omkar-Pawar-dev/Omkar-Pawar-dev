@@ -1,0 +1,12 @@
+[
+  {
+    "check": "ask-outcome",
+    "target": "#contact Email Omkar",
+    "reason": "The page intentionally opens a direct email draft; it does not collect or receive form submissions."
+  },
+  {
+    "check": "copy-story",
+    "target": "catalogue-argued story beats",
+    "reason": "The portfolio uses a catalogue turn across range, example, remainder, approach, and close."
+  }
+]
