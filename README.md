@@ -16,8 +16,8 @@
 
 ## 📌 Top projects
 
-- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task workspace with private groups, smart deadlines, completion history, role flares, Google sign-in, light/dark themes, self-service signup, and hardened account security [Live app](https://taskmaster-pro-nkbe.onrender.com/login) · ★ 0 · Python
-- [quiz-platform](https://github.com/Omkar-Pawar-dev/quiz-platform) — A very simplified replica of Giga Quizzes. You can download it or just fork it and use it with the readme file. You can deploy it completely for free. There is no requirement for any signup or cards, other than Render and metered turn, which both are free, by the way. · ★ 0 · TypeScript
+- [quiz-platform](https://github.com/Omkar-Pawar-dev/quiz-platform) — A very simplified replica of Giga Quizzes. You can download it or just fork it and use it with the readme file. You can deploy it completely for free. There is no requirement for any signup or cards, other than Render and metered turn, which both are free, by the way. · ★ 2 · TypeScript
+- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task workspace with private groups, smart deadlines, completion history, role flares, Google sign-in, light/dark themes, self-service signup, and hardened account security [Live app](https://taskmaster-pro-nkbe.onrender.com/login) · ★ 2 · Python
 - [DigiBazaar](https://github.com/Omkar-Pawar-dev/DigiBazaar) — Full-stack e-commerce web app built with Node.js, Express, MySQL, RBAC, and PayPal Sandbox integration. · ★ 0 · EJS
 - [DBMS-Assignment-3-Generator](https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator) — A containerized FastAPI and MySQL utility that dynamically generates, executes, and exports randomized, plagiarism-proof DBMS lab assignments as paginated PDFs and ER diagrams. · ★ 0 · Python
 - [GRAMODYOG-](https://github.com/Omkar-Pawar-dev/GRAMODYOG-) — SIH project · ★ 0
