@@ -17,9 +17,9 @@
 ## 📌 Top projects
 
 - [quiz-platform](https://github.com/Omkar-Pawar-dev/quiz-platform) — A very simplified replica of Giga Quizzes. You can download it or just fork it and use it with the readme file. You can deploy it completely for free. There is no requirement for any signup or cards, other than Render and metered turn, which both are free, by the way. [Live app](https://omkar-pawar-dev.github.io/quiz-platform/) · ★ 3 · TypeScript
-- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task workspace with private groups, smart deadlines, completion history, role flares, Google sign-in, light/dark themes, self-service signup, and hardened account security [Live app](https://taskmaster-pro-nkbe.onrender.com/login) · ★ 2 · Python
+- [TaskMaster-Pro](https://github.com/Omkar-Pawar-dev/TaskMaster-Pro) — Role-based Flask task workspace with private groups, smart deadlines, completion history, role flares, Google sign-in, light/dark themes, self-service signup, and hardened account security. [Live app](https://taskmaster-pro-nkbe.onrender.com/) · ★ 2 · Python
 - [DigiBazaar](https://github.com/Omkar-Pawar-dev/DigiBazaar) — Full-stack e-commerce web app built with Node.js, Express, MySQL, RBAC, and PayPal Sandbox integration. · ★ 1 · EJS
-- [DBMS-Assignment-3-Generator](https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator) — A containerized FastAPI and MySQL utility that dynamically generates, executes, and exports randomized, plagiarism-proof DBMS lab assignments as paginated PDFs and ER diagrams. [Live App](https://dbms.up.railway.app/) · ★ 0 · Python
+- [DBMS-Assignment-3-Generator](https://github.com/Omkar-Pawar-dev/DBMS-Assignment-3-Generator) — A containerized FastAPI and MySQL utility that dynamically generates, executes, and exports randomized, plagiarism-proof DBMS lab assignments as paginated PDFs and ER diagrams. [Live app](https://dbms.up.railway.app/) · ★ 0 · Python
 - [GRAMODYOG-](https://github.com/Omkar-Pawar-dev/GRAMODYOG-) — SIH project · ★ 0
 - [IOT-mini-project](https://github.com/Omkar-Pawar-dev/IOT-mini-project) — An IoT mini-project built on the NodeMCU ESP8266 that functions as a compact desktop study guide, published as the reproducible source repository referenced in my coursework submission. · ★ 0 · C++
 
@@ -45,4 +45,4 @@
   <a href="https://github.com/Omkar-Pawar-dev">GitHub</a> · <a href="https://www.linkedin.com/in/omkar-pawar-dev/">LinkedIn</a> · <a href="mailto:omkarp2541@gmail.com">Email</a> · <a href="mailto:omkarpawar.rmdstic.it@gmail.com">Additional email</a>
 </p>
 
-<p align="center"><sub>Profile data and repository details refresh automatically from GitHub every hour. You can also run the updater manually from the Actions tab.</sub></p>
+<p align="center"><sub>Profile data, live project links, and repository details refresh automatically from GitHub every hour. You can also run the updater manually from the Actions tab.</sub></p>
